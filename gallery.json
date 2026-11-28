@@ -10255,5 +10255,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Return of the Prodigal Son, by Rembrandt, completed in the year of 1668.",
     "looping": false,
     "music_prompt": "Dark, warm Dutch Baroque chamber music: a low cello and viola da gamba with sparse harpsichord, slow and forgiving, minor key turning gently consoling. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/raphael_transfiguration_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/raphael_transfiguration_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/raphael_transfiguration_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/raphael_transfiguration_640w.webp",
+    "title": "The Transfiguration - Raphael (AI Animated)",
+    "type": "video",
+    "date": "2026-11-28",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Raphael",
+    "artist_dates": "1483–1520",
+    "original_title": "The Transfiguration",
+    "original_date": "1516–1520",
+    "museum": "Pinacoteca Vaticana",
+    "credit_line": "Image: Wikimedia Commons, Raffael 096.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Raffael_096.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Transfiguration, by Raphael, completed in the year of 1516.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/gauguin_tahitian_women_on_the_beach_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/gauguin_tahitian_women_on_the_beach_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/gauguin_tahitian_women_on_the_beach_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/gauguin_tahitian_women_on_the_beach_640w.webp",
+    "title": "Tahitian Women on the Beach - Paul Gauguin (AI Animated)",
+    "type": "video",
+    "date": "2026-11-28",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Paul Gauguin",
+    "artist_dates": "1848–1903",
+    "original_title": "Tahitian Women on the Beach",
+    "original_date": "1891",
+    "museum": "Musée d'Orsay",
+    "credit_line": "Image: Wikimedia Commons, Paul Gauguin 056.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Paul_Gauguin_056.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Tahitian Women on the Beach, by Paul Gauguin, completed in the year of 1891.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/bosch_seven_deadly_sins_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/bosch_seven_deadly_sins_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/bosch_seven_deadly_sins_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/bosch_seven_deadly_sins_640w.webp",
+    "title": "The Seven Deadly Sins and the Four Last Things - Hieronymus Bosch (AI Animated)",
+    "type": "video",
+    "date": "2026-11-28",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Hieronymus Bosch",
+    "artist_dates": "c. 1450–1516",
+    "original_title": "The Seven Deadly Sins and the Four Last Things",
+    "original_date": "1505–1510",
+    "museum": "Museo del Prado",
+    "credit_line": "Image: Wikimedia Commons, Hieronymus Bosch- The Seven Deadly Sins and the Four Last Things.JPG",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hieronymus_Bosch-_The_Seven_Deadly_Sins_and_the_Four_Last_Things.JPG",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Seven Deadly Sins and the Four Last Things, by Hieronymus Bosch, completed in the year of 1505.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_at_eternitys_gate_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_at_eternitys_gate_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_at_eternitys_gate_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_at_eternitys_gate_640w.webp",
+    "title": "At Eternity's Gate - Vincent van Gogh (AI Animated)",
+    "type": "video",
+    "date": "2026-11-28",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Vincent van Gogh",
+    "artist_dates": "1853–1890",
+    "original_title": "At Eternity's Gate",
+    "original_date": "1890",
+    "museum": "Kröller-Müller Museum",
+    "credit_line": "Image: Wikimedia Commons, Van Gogh - At Eternity's Gate.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_At_Eternity%27s_Gate.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled At Eternity's Gate, by Vincent van Gogh, completed in the year of 1890.",
+    "looping": false
   }
 ]

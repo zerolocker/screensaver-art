@@ -10277,7 +10277,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Raffael_096.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Transfiguration, by Raphael, completed in the year of 1516.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Radiant High Renaissance sacred consort: viols and lute weaving slow polyphony over a soft chamber organ, luminous and awed, Roman chapel warmth. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/gauguin_tahitian_women_on_the_beach_animated.mp4",
@@ -10300,7 +10301,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Paul_Gauguin_056.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Tahitian Women on the Beach, by Paul Gauguin, completed in the year of 1891.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Languid Tahitian beach afternoon: soft ukulele and nylon guitar over a slow to'ere slit-drum and pahu pulse, warm major key, sun-heavy and unhurried. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/bosch_seven_deadly_sins_animated.mp4",
@@ -10323,7 +10325,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Hieronymus_Bosch-_The_Seven_Deadly_Sins_and_the_Four_Last_Things.JPG",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Seven Deadly Sins and the Four Last Things, by Hieronymus Bosch, completed in the year of 1505.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Early Netherlandish moral tableau: recorders, lute and soft crumhorn in a sparse late-medieval dance over a hurdy-gurdy drone, light tabor, curious and wry. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_at_eternitys_gate_animated.mp4",
@@ -10346,6 +10349,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_At_Eternity%27s_Gate.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled At Eternity's Gate, by Vincent van Gogh, completed in the year of 1890.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Quiet grief by a stove in Saint-Rémy, 1890: sparse solo cello and soft upright piano, slow minor-key lament with tender warmth, intimate and still. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

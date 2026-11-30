@@ -10351,5 +10351,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled At Eternity's Gate, by Vincent van Gogh, completed in the year of 1890.",
     "looping": false,
     "music_prompt": "Quiet grief by a stove in Saint-Rémy, 1890: sparse solo cello and soft upright piano, slow minor-key lament with tender warmth, intimate and still. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_the_astronomer_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_the_astronomer_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_the_astronomer_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_the_astronomer_640w.webp",
+    "title": "The Astronomer - Johannes Vermeer (AI Animated)",
+    "type": "video",
+    "date": "2026-11-30",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Johannes Vermeer",
+    "artist_dates": "1632–1675",
+    "original_title": "The Astronomer",
+    "original_date": "c. 1668",
+    "museum": "Louvre Museum",
+    "credit_line": "Image: Wikimedia Commons, Johannes Vermeer - The Astronomer - 1668.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Astronomer_-_1668.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Astronomer, by Johannes Vermeer, completed in the year of 1668.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/monet_women_in_the_garden_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/monet_women_in_the_garden_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/monet_women_in_the_garden_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/monet_women_in_the_garden_640w.webp",
+    "title": "Women in the Garden - Claude Monet (AI Animated)",
+    "type": "video",
+    "date": "2026-11-30",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Claude Monet",
+    "artist_dates": "1840–1926",
+    "original_title": "Women in the Garden",
+    "original_date": "1866",
+    "museum": "Musée d'Orsay",
+    "credit_line": "Image: Wikimedia Commons, Claude Monet 024.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_024.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Women in the Garden, by Claude Monet, completed in the year of 1866.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/titian_equestrian_portrait_of_charles_v_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/titian_equestrian_portrait_of_charles_v_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/titian_equestrian_portrait_of_charles_v_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/titian_equestrian_portrait_of_charles_v_640w.webp",
+    "title": "Equestrian Portrait of Charles V - Titian (AI Animated)",
+    "type": "video",
+    "date": "2026-11-30",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Titian",
+    "artist_dates": "c. 1490–1576",
+    "original_title": "Equestrian Portrait of Charles V",
+    "original_date": "1548",
+    "museum": "Museo del Prado",
+    "credit_line": "Image: Wikimedia Commons, Carlos V en Mühlberg, by Titian, from Prado in Google Earth.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Carlos_V_en_M%C3%BChlberg,_by_Titian,_from_Prado_in_Google_Earth.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Equestrian Portrait of Charles V, by Titian, completed in the year of 1548.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_parsonage_garden_at_nuenen_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_parsonage_garden_at_nuenen_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_parsonage_garden_at_nuenen_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_parsonage_garden_at_nuenen_640w.webp",
+    "title": "The Parsonage Garden at Nuenen - Vincent van Gogh (AI Animated)",
+    "type": "video",
+    "date": "2026-11-30",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Vincent van Gogh",
+    "artist_dates": "1853–1890",
+    "original_title": "The Parsonage Garden at Nuenen",
+    "original_date": "1884",
+    "museum": "Groninger Museum",
+    "credit_line": "Image: Wikimedia Commons, Van Gogh - The Parsonage Garden at Nuenen.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_The_Parsonage_Garden_at_Nuenen.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Parsonage Garden at Nuenen, by Vincent van Gogh, completed in the year of 1884.",
+    "looping": false
   }
 ]

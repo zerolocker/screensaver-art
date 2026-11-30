@@ -10373,7 +10373,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Astronomer_-_1668.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Astronomer, by Johannes Vermeer, completed in the year of 1668.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Quiet Dutch Golden Age study: solo viola da gamba and harpsichord, slow contemplative minor-leaning melody, warm candle-dim intimacy of a scholar at his globe. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/monet_women_in_the_garden_animated.mp4",
@@ -10396,7 +10397,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_024.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Women in the Garden, by Claude Monet, completed in the year of 1866.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Light airy chamber piece for a sunlit 1860s French garden: flute, harp and soft pizzicato strings, gentle major key, dappled and graceful. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/titian_equestrian_portrait_of_charles_v_animated.mp4",
@@ -10419,7 +10421,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Carlos_V_en_M%C3%BChlberg,_by_Titian,_from_Prado_in_Google_Earth.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Equestrian Portrait of Charles V, by Titian, completed in the year of 1548.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Stately sixteenth-century Spanish court music: lute, sackbut and low recorders in a slow processional pavane, dignified and solemn under a dusk sky. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_parsonage_garden_at_nuenen_animated.mp4",
@@ -10442,6 +10445,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_The_Parsonage_Garden_at_Nuenen.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Parsonage Garden at Nuenen, by Vincent van Gogh, completed in the year of 1884.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Muted late-winter Dutch village garden: sparse solo piano with soft cello drones, minor key, grey and earthy, slow and still. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

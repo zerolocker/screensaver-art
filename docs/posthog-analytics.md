@@ -32,7 +32,7 @@ The website and the Electron app send events to one PostHog project (US cloud).
 - `checkout_started` `{ source: web, product_id }` (`app/actions/stripe.ts`)
 - `app_checkout_session_created` `{ source: electron_app, existing_customer }` (`app/api/checkout/route.ts`)
 - `login_completed` `{ method: oauth }` (`app/auth/callback/route.ts`)
-- `download_served` `{ platform, asset }` (`app/download/[os]/route.ts`), the reliable download count
+- `download_served` `{ platform, asset, has_posthog_cookie, $raw_user_agent }` (`app/download/[os]/route.ts`). It counts every hit on `/download/mac`, bots included. `has_posthog_cookie: false` means the visitor never loaded the site (a crawler, a link previewer, or a pasted URL); filter on it, or on the user agent, for a count of real downloads. `robots.txt` disallows `/download/` so well-behaved crawlers stay out.
 - `download_link_requested` (`app/api/download-link/route.ts`)
 - From the Stripe webhook: `subscription_started`, `subscription_renewed`, `subscription_payment_failed`, `subscription_cancelled`
 

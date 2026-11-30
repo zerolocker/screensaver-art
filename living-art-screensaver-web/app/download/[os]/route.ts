@@ -23,18 +23,20 @@ const PLATFORMS: Record<string, { ext: string; label: string }> = {
 
 // Downloads are counted here on the server, where ad blockers can't drop them.
 // Reuse the visitor's PostHog id from its cookie, or mint an anonymous one.
-function downloadDistinctId(request: NextRequest): string {
+// `hasCookie` is false for a visitor who never loaded the site: a crawler, a
+// link previewer, or someone who pasted the URL.
+function downloadDistinctId(request: NextRequest): { id: string; hasCookie: boolean } {
   const token = process.env.NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN
   const raw = token ? request.cookies.get(`ph_${token}_posthog`)?.value : undefined
   if (raw) {
     try {
       const id = JSON.parse(decodeURIComponent(raw))?.distinct_id
-      if (typeof id === 'string' && id) return id
+      if (typeof id === 'string' && id) return { id, hasCookie: true }
     } catch {
       /* malformed cookie */
     }
   }
-  return `anon-download-${randomUUID()}`
+  return { id: `anon-download-${randomUUID()}`, hasCookie: false }
 }
 
 export async function GET(
@@ -83,11 +85,18 @@ export async function GET(
   try {
     const signed = await mintSignedAssetUrl(asset.url, token)
     if (signed) {
-      // `after()` flushes once the redirect has been sent.
+      // `after()` flushes once the redirect has been sent. `$raw_user_agent` is
+      // the property posthog-js uses, so bots can be filtered the same way.
+      const visitor = downloadDistinctId(request)
       getPostHogClient().capture({
-        distinctId: downloadDistinctId(request),
+        distinctId: visitor.id,
         event: 'download_served',
-        properties: { platform: platform.label, asset: asset.name },
+        properties: {
+          platform: platform.label,
+          asset: asset.name,
+          has_posthog_cookie: visitor.hasCookie,
+          $raw_user_agent: request.headers.get('user-agent')?.slice(0, 1000) ?? null,
+        },
       })
       after(flushPostHog)
       return NextResponse.redirect(signed, {

@@ -5,8 +5,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: '*',
       allow: '/',
-      // Auth-gated, transactional, or app-facing routes — crawlable noise.
-      disallow: ['/account', '/auth/', '/api/', '/checkout/', '/updates/'],
+      disallow: ['/account', '/auth/', '/api/', '/checkout/', '/updates/', '/download/'],
     },
     sitemap: 'https://living-art-screensaver.com/sitemap.xml',
   }

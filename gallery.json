@@ -10469,7 +10469,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:JEAN-FRAN%C3%87OIS_MILLET_-_El_%C3%81ngelus_(Museo_de_Orsay,_1857-1859._%C3%93leo_sobre_lienzo,_55.5_x_66_cm).jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Angelus, by Jean-François Millet, completed in the year of 1857.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Slow pastoral piece for solo cello and soft harmonium, a distant church bell tolling gently, warm minor key, hushed dusk over a French field. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/church_heart_of_the_andes_animated.mp4",
@@ -10492,7 +10493,8 @@
     "source_url": "https://www.metmuseum.org/art/collection/search/10481",
     "license": "CC0",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Heart of the Andes, by Frederic Edwin Church, completed in the year of 1859.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Expansive romantic orchestral pastorale: warm strings, soft French horn, harp arpeggios and a light pan flute, sunlit Andean valley with a waterfall, serene and majestic. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_inspiration_of_saint_matthew_animated.mp4",
@@ -10515,7 +10517,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Caravaggio_-_La_inspiraci%C3%B3n_de_San_Mateo_(San_Luigi_dei_Francesi,_Roma).jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Inspiration of Saint Matthew, by Caravaggio, completed in the year of 1602.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Early Baroque Roman chamber music: theorbo, viola da gamba and quiet chamber organ, contemplative and luminous, gently flowing counterpoint. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/van_der_weyden_descent_from_the_cross_animated.mp4",
@@ -10538,6 +10541,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:El_Descendimiento,_by_Rogier_van_der_Weyden,_from_Prado_in_Google_Earth.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Descent from the Cross, by Rogier van der Weyden, completed in the year of 1435.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Solemn Flemish Renaissance consort of recorders and viols with a soft portative organ, slow sorrowful lament in a minor mode, sparse and reverent. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

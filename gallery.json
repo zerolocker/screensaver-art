@@ -10447,5 +10447,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Parsonage Garden at Nuenen, by Vincent van Gogh, completed in the year of 1884.",
     "looping": false,
     "music_prompt": "Muted late-winter Dutch village garden: sparse solo piano with soft cello drones, minor key, grey and earthy, slow and still. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/millet_the_angelus_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/millet_the_angelus_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/millet_the_angelus_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/millet_the_angelus_640w.webp",
+    "title": "The Angelus - Jean-François Millet (AI Animated)",
+    "type": "video",
+    "date": "2026-12-01",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Jean-François Millet",
+    "artist_dates": "1814–1875",
+    "original_title": "The Angelus",
+    "original_date": "1857–1859",
+    "museum": "Musée d'Orsay",
+    "credit_line": "Image: Wikimedia Commons, JEAN-FRANÇOIS MILLET - El Ángelus (Museo de Orsay, 1857-1859. Óleo sobre lienzo, 55.5 x 66 cm).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:JEAN-FRAN%C3%87OIS_MILLET_-_El_%C3%81ngelus_(Museo_de_Orsay,_1857-1859._%C3%93leo_sobre_lienzo,_55.5_x_66_cm).jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Angelus, by Jean-François Millet, completed in the year of 1857.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/church_heart_of_the_andes_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/church_heart_of_the_andes_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/church_heart_of_the_andes_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/church_heart_of_the_andes_640w.webp",
+    "title": "Heart of the Andes - Frederic Edwin Church (AI Animated)",
+    "type": "video",
+    "date": "2026-12-01",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Frederic Edwin Church",
+    "artist_dates": "1826–1900",
+    "original_title": "Heart of the Andes",
+    "original_date": "1859",
+    "museum": "The Metropolitan Museum of Art",
+    "credit_line": "Bequest of Margaret E. Dows, 1909",
+    "source_url": "https://www.metmuseum.org/art/collection/search/10481",
+    "license": "CC0",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Heart of the Andes, by Frederic Edwin Church, completed in the year of 1859.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_inspiration_of_saint_matthew_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_inspiration_of_saint_matthew_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_inspiration_of_saint_matthew_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_inspiration_of_saint_matthew_640w.webp",
+    "title": "The Inspiration of Saint Matthew - Caravaggio (AI Animated)",
+    "type": "video",
+    "date": "2026-12-01",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Caravaggio",
+    "artist_dates": "1571–1610",
+    "original_title": "The Inspiration of Saint Matthew",
+    "original_date": "1602",
+    "museum": "San Luigi dei Francesi",
+    "credit_line": "Image: Wikimedia Commons, Caravaggio - La inspiración de San Mateo (San Luigi dei Francesi, Roma).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Caravaggio_-_La_inspiraci%C3%B3n_de_San_Mateo_(San_Luigi_dei_Francesi,_Roma).jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Inspiration of Saint Matthew, by Caravaggio, completed in the year of 1602.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/van_der_weyden_descent_from_the_cross_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/van_der_weyden_descent_from_the_cross_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/van_der_weyden_descent_from_the_cross_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/van_der_weyden_descent_from_the_cross_640w.webp",
+    "title": "The Descent from the Cross - Rogier van der Weyden (AI Animated)",
+    "type": "video",
+    "date": "2026-12-01",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Rogier van der Weyden",
+    "artist_dates": "1390s–1464",
+    "original_title": "The Descent from the Cross",
+    "original_date": "c. 1435–38",
+    "museum": "Museo del Prado",
+    "credit_line": "Image: Wikimedia Commons, El Descendimiento, by Rogier van der Weyden, from Prado in Google Earth.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:El_Descendimiento,_by_Rogier_van_der_Weyden,_from_Prado_in_Google_Earth.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Descent from the Cross, by Rogier van der Weyden, completed in the year of 1435.",
+    "looping": false
   }
 ]

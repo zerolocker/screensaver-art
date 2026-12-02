@@ -10543,5 +10543,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Descent from the Cross, by Rogier van der Weyden, completed in the year of 1435.",
     "looping": false,
     "music_prompt": "Solemn Flemish Renaissance consort of recorders and viols with a soft portative organ, slow sorrowful lament in a minor mode, sparse and reverent. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_the_music_lesson_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_the_music_lesson_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_the_music_lesson_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_the_music_lesson_640w.webp",
+    "title": "The Music Lesson - Johannes Vermeer (AI Animated)",
+    "type": "video",
+    "date": "2026-12-02",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Johannes Vermeer",
+    "artist_dates": "1632–1675",
+    "original_title": "The Music Lesson",
+    "original_date": "1662",
+    "museum": "Royal Collection",
+    "credit_line": "Image: Wikimedia Commons, Johannes Vermeer - Lady at the Virginal with a Gentleman, 'The Music Lesson' - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Lady_at_the_Virginal_with_a_Gentleman,_%27The_Music_Lesson%27_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Music Lesson, by Johannes Vermeer, completed in the year of 1662.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/velazquez_old_woman_cooking_eggs_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/velazquez_old_woman_cooking_eggs_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/velazquez_old_woman_cooking_eggs_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/velazquez_old_woman_cooking_eggs_640w.webp",
+    "title": "An Old Woman Cooking Eggs - Diego Velázquez (AI Animated)",
+    "type": "video",
+    "date": "2026-12-02",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Diego Velázquez",
+    "artist_dates": "1599–1660",
+    "original_title": "Old Woman Cooking Eggs",
+    "original_date": "1618",
+    "museum": "National Galleries Scotland",
+    "credit_line": "Image: Wikimedia Commons, Diego Velazquez - An Old Woman Cooking Eggs - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Diego_Velazquez_-_An_Old_Woman_Cooking_Eggs_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled An Old Woman Cooking Eggs, by Diego Velázquez, completed in the year of 1618.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/renoir_the_umbrellas_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/renoir_the_umbrellas_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/renoir_the_umbrellas_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/renoir_the_umbrellas_640w.webp",
+    "title": "The Umbrellas - Pierre-Auguste Renoir (AI Animated)",
+    "type": "video",
+    "date": "2026-12-02",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Pierre-Auguste Renoir",
+    "artist_dates": "1841–1919",
+    "original_title": "The Umbrellas",
+    "original_date": "c. 1881–1886",
+    "museum": "National Gallery",
+    "credit_line": "Image: Wikimedia Commons, Pierre-Auguste Renoir, The Umbrellas, ca. 1881-86.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir,_The_Umbrellas,_ca._1881-86.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Umbrellas, by Pierre-Auguste Renoir, completed in the year of 1881.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/friedrich_chalk_cliffs_on_ruegen_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/friedrich_chalk_cliffs_on_ruegen_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/friedrich_chalk_cliffs_on_ruegen_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/friedrich_chalk_cliffs_on_ruegen_640w.webp",
+    "title": "Chalk Cliffs on Rügen - Caspar David Friedrich (AI Animated)",
+    "type": "video",
+    "date": "2026-12-02",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Caspar David Friedrich",
+    "artist_dates": "1774–1840",
+    "original_title": "Chalk Cliffs on Rügen",
+    "original_date": "1818",
+    "museum": "Kunst Museum Winterthur | Reinhart am Stadtgarten",
+    "credit_line": "Image: Wikimedia Commons, Caspar David Friedrich's Chalk Cliffs on Rügen.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich%27s_Chalk_Cliffs_on_R%C3%BCgen.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Chalk Cliffs on Rügen, by Caspar David Friedrich, completed in the year of 1818.",
+    "looping": false
   }
 ]

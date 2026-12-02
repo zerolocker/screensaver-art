@@ -10565,7 +10565,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Lady_at_the_Virginal_with_a_Gentleman,_%27The_Music_Lesson%27_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Music Lesson, by Johannes Vermeer, completed in the year of 1662.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Seventeenth-century Dutch chamber music: harpsichord with a viola da gamba, calm and contemplative in a sunlit room. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/velazquez_old_woman_cooking_eggs_animated.mp4",
@@ -10588,7 +10589,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Diego_Velazquez_-_An_Old_Woman_Cooking_Eggs_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled An Old Woman Cooking Eggs, by Diego Velázquez, completed in the year of 1618.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Intimate Spanish baroque guitar and low cello, warm and earthy, quiet and candlelit like a humble kitchen. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/renoir_the_umbrellas_animated.mp4",
@@ -10611,7 +10613,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir,_The_Umbrellas,_ca._1881-86.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Umbrellas, by Pierre-Auguste Renoir, completed in the year of 1881.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Light Parisian salon waltz on solo piano with soft clarinet and gentle pizzicato strings, airy and graceful like a rainy boulevard stroll. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/friedrich_chalk_cliffs_on_ruegen_animated.mp4",
@@ -10634,6 +10637,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich%27s_Chalk_Cliffs_on_R%C3%BCgen.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Chalk Cliffs on Rügen, by Caspar David Friedrich, completed in the year of 1818.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Romantic-era string quartet with soft horn, warm and serene, evoking wind over sea cliffs and a hazy summer horizon. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

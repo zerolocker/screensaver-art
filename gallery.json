@@ -10661,7 +10661,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_The_Lady_of_Shalott_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Lady of Shalott, by John William Waterhouse, completed in the year of 1888.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Melancholy Victorian Arthurian ballad mood: solo cello over slow harp and soft string drone, autumn river at dusk, quiet and mournful. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/michelangelo_torment_of_saint_anthony_animated.mp4",
@@ -10684,7 +10685,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo_Buonarroti_-_The_Torment_of_Saint_Anthony_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Torment of Saint Anthony, by Michelangelo, completed in the year of 1487.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Dark late-15th-century Florentine mood: low organ drone, sackbut and frame drum with eerie shawm lines, restrained tension in the sky. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/sargent_carnation_lily_lily_rose_animated.mp4",
@@ -10707,7 +10709,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:John_Singer_Sargent_-_Carnation,_Lily,_Lily,_Rose_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Carnation, Lily, Lily, Rose, by John Singer Sargent, completed in the year of 1885.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Gentle late-Victorian chamber music: celesta, soft harp arpeggios and muted strings, warm and twilit like lanterns glowing in a summer garden. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/raphael_dream_of_a_knight_animated.mp4",
@@ -10730,6 +10733,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Sanzio_Raffaello_-_Visione_del_cavaliere_(circa_1504).jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Dream of a Knight, by Raphael, completed in the year of 1504.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Serene Italian Renaissance pastoral: lute, recorder and viola da gamba in a gentle dance-like air, sunlit dreamy countryside. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

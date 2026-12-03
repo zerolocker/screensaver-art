@@ -10639,5 +10639,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Chalk Cliffs on Rügen, by Caspar David Friedrich, completed in the year of 1818.",
     "looping": false,
     "music_prompt": "Romantic-era string quartet with soft horn, warm and serene, evoking wind over sea cliffs and a hazy summer horizon. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/waterhouse_lady_of_shalott_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/waterhouse_lady_of_shalott_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/waterhouse_lady_of_shalott_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/waterhouse_lady_of_shalott_640w.webp",
+    "title": "The Lady of Shalott - John William Waterhouse (AI Animated)",
+    "type": "video",
+    "date": "2026-12-03",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "John William Waterhouse",
+    "artist_dates": "1849–1917",
+    "original_title": "The Lady of Shalott",
+    "original_date": "1888",
+    "museum": "Tate Britain",
+    "credit_line": "Image: Wikimedia Commons, John William Waterhouse - The Lady of Shalott - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_The_Lady_of_Shalott_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Lady of Shalott, by John William Waterhouse, completed in the year of 1888.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/michelangelo_torment_of_saint_anthony_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/michelangelo_torment_of_saint_anthony_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/michelangelo_torment_of_saint_anthony_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/michelangelo_torment_of_saint_anthony_640w.webp",
+    "title": "The Torment of Saint Anthony - Michelangelo (AI Animated)",
+    "type": "video",
+    "date": "2026-12-03",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Michelangelo",
+    "artist_dates": "1475–1564",
+    "original_title": "The Torment of Saint Anthony",
+    "original_date": "1487",
+    "museum": "Kimbell Art Museum",
+    "credit_line": "Image: Wikimedia Commons, Michelangelo Buonarroti - The Torment of Saint Anthony - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Michelangelo_Buonarroti_-_The_Torment_of_Saint_Anthony_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Torment of Saint Anthony, by Michelangelo, completed in the year of 1487.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/sargent_carnation_lily_lily_rose_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/sargent_carnation_lily_lily_rose_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/sargent_carnation_lily_lily_rose_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/sargent_carnation_lily_lily_rose_640w.webp",
+    "title": "Carnation, Lily, Lily, Rose - John Singer Sargent (AI Animated)",
+    "type": "video",
+    "date": "2026-12-03",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "John Singer Sargent",
+    "artist_dates": "1856–1925",
+    "original_title": "Carnation, Lily, Lily and Rose",
+    "original_date": "1885–1886",
+    "museum": "Tate Britain",
+    "credit_line": "Image: Wikimedia Commons, John Singer Sargent - Carnation, Lily, Lily, Rose - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:John_Singer_Sargent_-_Carnation,_Lily,_Lily,_Rose_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Carnation, Lily, Lily, Rose, by John Singer Sargent, completed in the year of 1885.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/raphael_dream_of_a_knight_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/raphael_dream_of_a_knight_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/raphael_dream_of_a_knight_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/raphael_dream_of_a_knight_640w.webp",
+    "title": "The Dream of a Knight - Raphael (AI Animated)",
+    "type": "video",
+    "date": "2026-12-03",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Raphael",
+    "artist_dates": "1483–1520",
+    "original_title": "The Dream of a Knight",
+    "original_date": "c. 1504",
+    "museum": "National Gallery",
+    "credit_line": "Image: Wikimedia Commons, Sanzio Raffaello - Visione del cavaliere (circa 1504).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sanzio_Raffaello_-_Visione_del_cavaliere_(circa_1504).jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Dream of a Knight, by Raphael, completed in the year of 1504.",
+    "looping": false
   }
 ]

@@ -10735,5 +10735,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Dream of a Knight, by Raphael, completed in the year of 1504.",
     "looping": false,
     "music_prompt": "Serene Italian Renaissance pastoral: lute, recorder and viola da gamba in a gentle dance-like air, sunlit dreamy countryside. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/velazquez_portrait_of_innocent_x_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/velazquez_portrait_of_innocent_x_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/velazquez_portrait_of_innocent_x_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/velazquez_portrait_of_innocent_x_640w.webp",
+    "title": "Portrait of Innocent X - Diego Velázquez (AI Animated)",
+    "type": "video",
+    "date": "2026-12-04",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Diego Velázquez",
+    "artist_dates": "1599–1660",
+    "original_title": "Portrait of Innocent X",
+    "original_date": "1649–1650",
+    "museum": "Galleria Doria Pamphilj",
+    "credit_line": "Image: Wikimedia Commons, Diego Velázquez, Portrait du pape Innocent X, 1650, huile sur toile, 140 × 120 cm, Rome, Galleria Doria Pamphilj (inv. 237).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Diego_Vel%C3%A1zquez,_Portrait_du_pape_Innocent_X,_1650,_huile_sur_toile,_140_%C3%97_120_cm,_Rome,_Galleria_Doria_Pamphilj_(inv._237).jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Portrait of Innocent X, by Diego Velázquez, completed in the year of 1649.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_the_concert_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_the_concert_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_the_concert_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_the_concert_640w.webp",
+    "title": "The Concert - Johannes Vermeer (AI Animated)",
+    "type": "video",
+    "date": "2026-12-04",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Johannes Vermeer",
+    "artist_dates": "1632–1675",
+    "original_title": "The Concert",
+    "original_date": "1663",
+    "museum": "Isabella Stewart Gardner Museum",
+    "credit_line": "Image: Wikimedia Commons, Vermeer The Concert.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Vermeer_The_Concert.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Concert, by Johannes Vermeer, completed in the year of 1663.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/leonardo_portrait_of_a_musician_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/leonardo_portrait_of_a_musician_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/leonardo_portrait_of_a_musician_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/leonardo_portrait_of_a_musician_640w.webp",
+    "title": "Portrait of a Musician - Leonardo da Vinci (AI Animated)",
+    "type": "video",
+    "date": "2026-12-04",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Leonardo da Vinci",
+    "artist_dates": "1452–1519",
+    "original_title": "Portrait of a Musician",
+    "original_date": "c. 1485",
+    "museum": "Pinacoteca Ambrosiana",
+    "credit_line": "Image: Wikimedia Commons, Leonardo da Vinci - Portrait of a Musician - Pinacoteca Ambrosiana.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Portrait_of_a_Musician_-_Pinacoteca_Ambrosiana.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Portrait of a Musician, by Leonardo da Vinci, completed in the year of 1485.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_agostina_segatori_cafe_du_tambourin_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_agostina_segatori_cafe_du_tambourin_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_agostina_segatori_cafe_du_tambourin_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_agostina_segatori_cafe_du_tambourin_640w.webp",
+    "title": "Agostina Segatori Sitting in the Café du Tambourin - Vincent van Gogh (AI Animated)",
+    "type": "video",
+    "date": "2026-12-04",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Vincent van Gogh",
+    "artist_dates": "1853–1890",
+    "original_title": "Agostina Segatori Sitting in the Café du Tambourin",
+    "original_date": "1887",
+    "museum": "Van Gogh Museum",
+    "credit_line": "Image: Wikimedia Commons, Vincent van Gogh - In the café - Agostina Segatori in Le Tambourin - Google Art Project 2.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_In_the_caf%C3%A9_-_Agostina_Segatori_in_Le_Tambourin_-_Google_Art_Project_2.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Agostina Segatori Sitting in the Café du Tambourin, by Vincent van Gogh, completed in the year of 1887.",
+    "looping": false
   }
 ]

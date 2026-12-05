@@ -267,7 +267,7 @@ export function SubscriptionCard({
               <span className="text-muted-foreground">{PRICING.interval}</span>
             </div>
             <p className="text-xs text-muted-foreground/80">
-              {PRICING.billingNote} · promo through {PRICING.promoThrough} · cancel anytime
+              {PRICING.billingNote} · cancel anytime
             </p>
             <Button
               onClick={() => run('monthly', () => onCheckout('monthly'))}

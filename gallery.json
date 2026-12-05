@@ -10831,5 +10831,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Agostina Segatori Sitting in the Café du Tambourin, by Vincent van Gogh, completed in the year of 1887.",
     "looping": false,
     "music_prompt": "Bohemian 1880s Paris café: gentle solo accordion with soft upright piano and brushed snare, wistful, smoky and unhurried. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/bonheur_the_horse_fair_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/bonheur_the_horse_fair_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/bonheur_the_horse_fair_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/bonheur_the_horse_fair_640w.webp",
+    "title": "The Horse Fair - Rosa Bonheur (AI Animated)",
+    "type": "video",
+    "date": "2026-12-05",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Rosa Bonheur",
+    "artist_dates": "1822–1899",
+    "original_title": "The Horse Fair",
+    "original_date": "1852–55",
+    "museum": "The Metropolitan Museum of Art",
+    "credit_line": "Gift of Cornelius Vanderbilt, 1887",
+    "source_url": "https://www.metmuseum.org/art/collection/search/435702",
+    "license": "CC0",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Horse Fair, by Rosa Bonheur, completed in the year of 1852.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/titian_assumption_of_the_virgin_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/titian_assumption_of_the_virgin_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/titian_assumption_of_the_virgin_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/titian_assumption_of_the_virgin_640w.webp",
+    "title": "Assumption of the Virgin - Titian (AI Animated)",
+    "type": "video",
+    "date": "2026-12-05",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Titian",
+    "artist_dates": "c. 1490–1576",
+    "original_title": "Assumption of the Virgin",
+    "original_date": "1516–1518",
+    "museum": "Santa Maria Gloriosa dei Frari",
+    "credit_line": "Image: Wikimedia Commons, Tizian 041.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tizian_041.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Assumption of the Virgin, by Titian, completed in the year of 1516.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/watteau_embarkation_for_cythera_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/watteau_embarkation_for_cythera_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/watteau_embarkation_for_cythera_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/watteau_embarkation_for_cythera_640w.webp",
+    "title": "The Embarkation for Cythera - Jean-Antoine Watteau (AI Animated)",
+    "type": "video",
+    "date": "2026-12-05",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Jean-Antoine Watteau",
+    "artist_dates": "1684–1721",
+    "original_title": "The Embarkation for Cythera",
+    "original_date": "1717",
+    "museum": "Louvre Museum",
+    "credit_line": "Image: Wikimedia Commons, L'Embarquement pour Cythère, by Antoine Watteau, from C2RMF retouched.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:L%27Embarquement_pour_Cyth%C3%A8re,_by_Antoine_Watteau,_from_C2RMF_retouched.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Embarkation for Cythera, by Jean-Antoine Watteau, completed in the year of 1717.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_skull_with_burning_cigarette_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_skull_with_burning_cigarette_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_skull_with_burning_cigarette_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_skull_with_burning_cigarette_640w.webp",
+    "title": "Skull of a Skeleton with Burning Cigarette - Vincent van Gogh (AI Animated)",
+    "type": "video",
+    "date": "2026-12-05",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Vincent van Gogh",
+    "artist_dates": "1853–1890",
+    "original_title": "Skull of a Skeleton with Burning Cigarette",
+    "original_date": "1886",
+    "museum": "Van Gogh Museum",
+    "credit_line": "Image: Wikimedia Commons, Kop van een skelet met brandende sigaret - s0083V1962 - Van Gogh Museum.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kop_van_een_skelet_met_brandende_sigaret_-_s0083V1962_-_Van_Gogh_Museum.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Skull of a Skeleton with Burning Cigarette, by Vincent van Gogh, completed in the year of 1886.",
+    "looping": false
   }
 ]

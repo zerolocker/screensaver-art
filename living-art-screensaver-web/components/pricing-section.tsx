@@ -107,7 +107,7 @@ export function PricingSection() {
                 <span className="mb-[9px] text-[16px] text-muted-foreground">{PRICING.interval}</span>
               </div>
               <p className="mt-[10px] font-mono text-[13px] tracking-[0.5px] text-muted-foreground-subtle">
-                {PRICING.billingNote} · promo through {PRICING.promoThrough}
+                {PRICING.billingNote}
               </p>
             </div>
 

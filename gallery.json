@@ -10853,7 +10853,8 @@
     "source_url": "https://www.metmuseum.org/art/collection/search/435702",
     "license": "CC0",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Horse Fair, by Rosa Bonheur, completed in the year of 1852.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Nineteenth-century French pastoral strings with light horn calls and a steady walking pizzicato pulse, earthy and lively like hooves on a dusty boulevard under grey skies. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/titian_assumption_of_the_virgin_animated.mp4",
@@ -10876,7 +10877,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Tizian_041.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Assumption of the Virgin, by Titian, completed in the year of 1516.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Venetian Renaissance sacred consort: soft viols, lute and a warm chamber organ in luminous major harmony, slow and uplifted, golden and serene. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/watteau_embarkation_for_cythera_animated.mp4",
@@ -10899,7 +10901,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:L%27Embarquement_pour_Cyth%C3%A8re,_by_Antoine_Watteau,_from_C2RMF_retouched.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Embarkation for Cythera, by Jean-Antoine Watteau, completed in the year of 1717.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Graceful French Rococo harpsichord with flute and a small string ensemble, gentle minuet lilt, dreamy and tender, soft afternoon light over a misty lake. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_skull_with_burning_cigarette_animated.mp4",
@@ -10922,6 +10925,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Kop_van_een_skelet_met_brandende_sigaret_-_s0083V1962_-_Van_Gogh_Museum.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Skull of a Skeleton with Burning Cigarette, by Vincent van Gogh, completed in the year of 1886.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Sparse late-night solo piano with a muted upright bass, slow and darkly wry, smoky Paris garret mood, soft minor chords drifting like cigarette smoke. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

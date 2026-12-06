@@ -10,7 +10,7 @@ import { FREE_ITEM_COUNT } from './gallery'
 export const PRICING = {
   /** Headline per-month promotional price we advertise. */
   promoPrice: '$0.99',
-  /** Shown struck through; applies after `promoThrough`. */
+  /** Shown struck through next to `promoPrice`. */
   regularPrice: '$2',
   interval: '/month',
   /** `promoPrice × billingPeriodMonths`. Must equal the Stripe Price's `unit_amount`. */
@@ -21,8 +21,6 @@ export const PRICING = {
   billingNote: 'Billed quarterly',
   /** Size of the free tier. */
   freeItemCount: FREE_ITEM_COUNT,
-  /** Human-readable last day the promo price is valid. */
-  promoThrough: '2026/12/31',
   /** One-time purchase of the whole gallery, including future art. Must equal `STRIPE_LIFETIME_PRICE_ID`'s amount. */
   lifetimePrice: '$15.99',
   /** Display name of the one-time offer, shared across every surface. */

@@ -10927,5 +10927,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Skull of a Skeleton with Burning Cigarette, by Vincent van Gogh, completed in the year of 1886.",
     "looping": false,
     "music_prompt": "Sparse late-night solo piano with a muted upright bass, slow and darkly wry, smoky Paris garret mood, soft minor chords drifting like cigarette smoke. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/fabritius_the_goldfinch_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/fabritius_the_goldfinch_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/fabritius_the_goldfinch_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/fabritius_the_goldfinch_640w.webp",
+    "title": "The Goldfinch - Carel Fabritius (AI Animated)",
+    "type": "video",
+    "date": "2026-12-06",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Carel Fabritius",
+    "artist_dates": "1622–1654",
+    "original_title": "The Goldfinch",
+    "original_date": "1654",
+    "museum": "Mauritshuis",
+    "credit_line": "Image: Wikimedia Commons, Carel Fabritius - The Goldfinch - 605 - Mauritshuis.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Carel_Fabritius_-_The_Goldfinch_-_605_-_Mauritshuis.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Goldfinch, by Carel Fabritius, completed in the year of 1654.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/cole_the_oxbow_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/cole_the_oxbow_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/cole_the_oxbow_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/cole_the_oxbow_640w.webp",
+    "title": "The Oxbow - Thomas Cole (AI Animated)",
+    "type": "video",
+    "date": "2026-12-06",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Thomas Cole",
+    "artist_dates": "1801–1848",
+    "original_title": "View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm—The Oxbow",
+    "original_date": "1836",
+    "museum": "The Metropolitan Museum of Art",
+    "credit_line": "Gift of Mrs. Russell Sage, 1908",
+    "source_url": "https://www.metmuseum.org/art/collection/search/10497",
+    "license": "CC0",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Oxbow, by Thomas Cole, completed in the year of 1836.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/whistler_nocturne_falling_rocket_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/whistler_nocturne_falling_rocket_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/whistler_nocturne_falling_rocket_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/whistler_nocturne_falling_rocket_640w.webp",
+    "title": "Nocturne in Black and Gold – The Falling Rocket - James McNeill Whistler (AI Animated)",
+    "type": "video",
+    "date": "2026-12-06",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "James McNeill Whistler",
+    "artist_dates": "1834–1903",
+    "original_title": "Nocturne in Black and Gold – The Falling Rocket",
+    "original_date": "1875",
+    "museum": "Detroit Institute of Arts",
+    "credit_line": "Image: Wikimedia Commons, Whistler-Nocturne in black and gold.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Whistler-Nocturne_in_black_and_gold.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Nocturne in Black and Gold – The Falling Rocket, by James McNeill Whistler, completed in the year of 1875.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/gainsborough_mr_and_mrs_andrews_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/gainsborough_mr_and_mrs_andrews_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/gainsborough_mr_and_mrs_andrews_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/gainsborough_mr_and_mrs_andrews_640w.webp",
+    "title": "Mr and Mrs Andrews - Thomas Gainsborough (AI Animated)",
+    "type": "video",
+    "date": "2026-12-06",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Thomas Gainsborough",
+    "artist_dates": "1727–1788",
+    "original_title": "Mr and Mrs Andrews",
+    "original_date": "1748–1750",
+    "museum": "National Gallery",
+    "credit_line": "Image: Wikimedia Commons, Thomas Gainsborough - Mr. und Mrs. Andrews (c. 1750).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Thomas_Gainsborough_-_Mr._und_Mrs._Andrews_(c._1750).jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Mr and Mrs Andrews, by Thomas Gainsborough, completed in the year of 1748.",
+    "looping": false
   }
 ]

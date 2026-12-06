@@ -10949,7 +10949,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Carel_Fabritius_-_The_Goldfinch_-_605_-_Mauritshuis.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Goldfinch, by Carel Fabritius, completed in the year of 1654.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Intimate Dutch Golden Age chamber music: solo baroque recorder over soft theorbo and viola da gamba, light and bird-like, a quiet sunlit room. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/cole_the_oxbow_animated.mp4",
@@ -10972,7 +10973,8 @@
     "source_url": "https://www.metmuseum.org/art/collection/search/10497",
     "license": "CC0",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Oxbow, by Thomas Cole, completed in the year of 1836.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Broad American Romantic landscape music: warm strings and soft French horn over low piano, a distant storm giving way to sunlight across a wide river valley. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/whistler_nocturne_falling_rocket_animated.mp4",
@@ -10995,7 +10997,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Whistler-Nocturne_in_black_and_gold.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Nocturne in Black and Gold – The Falling Rocket, by James McNeill Whistler, completed in the year of 1875.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Nocturnal and impressionistic: hushed solo piano with sparse celesta glints like falling sparks, soft low strings, smoky night over dark water. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/gainsborough_mr_and_mrs_andrews_animated.mp4",
@@ -11018,6 +11021,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Thomas_Gainsborough_-_Mr._und_Mrs._Andrews_(c._1750).jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Mr and Mrs Andrews, by Thomas Gainsborough, completed in the year of 1748.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Graceful English Georgian pastoral: harpsichord with a small string ensemble and gentle oboe, an unhurried minuet feel, warm summer afternoon in the countryside. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

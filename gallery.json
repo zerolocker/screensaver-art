@@ -11023,5 +11023,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Mr and Mrs Andrews, by Thomas Gainsborough, completed in the year of 1748.",
     "looping": false,
     "music_prompt": "Graceful English Georgian pastoral: harpsichord with a small string ensemble and gentle oboe, an unhurried minuet feel, warm summer afternoon in the countryside. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/manet_the_railway_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/manet_the_railway_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/manet_the_railway_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/manet_the_railway_640w.webp",
+    "title": "The Railway - Édouard Manet (AI Animated)",
+    "type": "video",
+    "date": "2026-12-07",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Édouard Manet",
+    "artist_dates": "1832–1883",
+    "original_title": "The Railway",
+    "original_date": "1873",
+    "museum": "National Gallery of Art",
+    "credit_line": "Gift of Horace Havemeyer in memory of his mother, Louisine W. Havemeyer",
+    "source_url": "https://www.nga.gov/collection/art-object-page.43624.html",
+    "license": "CC0",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Railway, by Édouard Manet, completed in the year of 1873.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_childrens_games_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_childrens_games_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_childrens_games_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_childrens_games_640w.webp",
+    "title": "Children's Games - Pieter Bruegel the Elder (AI Animated)",
+    "type": "video",
+    "date": "2026-12-07",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Pieter Bruegel the Elder",
+    "artist_dates": "1520s–1569",
+    "original_title": "Children's Games",
+    "original_date": "1560",
+    "museum": "Kunsthistorisches Museum",
+    "credit_line": "Image: Wikimedia Commons, Pieter Bruegel the Elder - Children’s Games - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Children%E2%80%99s_Games_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Children's Games, by Pieter Bruegel the Elder, completed in the year of 1560.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/durer_young_hare_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/durer_young_hare_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/durer_young_hare_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/durer_young_hare_640w.webp",
+    "title": "Young Hare - Albrecht Dürer (AI Animated)",
+    "type": "video",
+    "date": "2026-12-07",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Albrecht Dürer",
+    "artist_dates": "1471–1528",
+    "original_title": "Young Hare",
+    "original_date": "1502",
+    "museum": "Albertina",
+    "credit_line": "Image: Wikimedia Commons, Albrecht Dürer - Hare, 1502 - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Hare,_1502_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Young Hare, by Albrecht Dürer, completed in the year of 1502.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_almond_blossom_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_almond_blossom_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_almond_blossom_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_almond_blossom_640w.webp",
+    "title": "Almond Blossom - Vincent van Gogh (AI Animated)",
+    "type": "video",
+    "date": "2026-12-07",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Vincent van Gogh",
+    "artist_dates": "1853–1890",
+    "original_title": "Almond Blossom",
+    "original_date": "1890",
+    "museum": "Van Gogh Museum",
+    "credit_line": "Image: Wikimedia Commons, Amandelbloesem - s0176V1962 - Van Gogh Museum.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Amandelbloesem_-_s0176V1962_-_Van_Gogh_Museum.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Almond Blossom, by Vincent van Gogh, completed in the year of 1890.",
+    "looping": false
   }
 ]

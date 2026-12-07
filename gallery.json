@@ -11045,7 +11045,8 @@
     "source_url": "https://www.nga.gov/collection/art-object-page.43624.html",
     "license": "CC0",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Railway, by Édouard Manet, completed in the year of 1873.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Parisian 1870s salon chamber music: solo piano with a warm cello line, wistful and calm, soft afternoon light and drifting steam, unhurried waltz feel. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_childrens_games_animated.mp4",
@@ -11068,7 +11069,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Children%E2%80%99s_Games_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Children's Games, by Pieter Bruegel the Elder, completed in the year of 1560.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Lively Flemish folk dance tune on bagpipe drone, fiddle, recorder and light hand drum, playful village-square bustle kept restrained and steady. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/durer_young_hare_animated.mp4",
@@ -11091,7 +11093,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Hare,_1502_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Young Hare, by Albrecht Dürer, completed in the year of 1502.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Quiet Renaissance lute and recorder duet, delicate and attentive, a still meadow at dawn, sparse plucked notes with gentle pauses. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_almond_blossom_animated.mp4",
@@ -11114,6 +11117,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Amandelbloesem_-_s0176V1962_-_Van_Gogh_Museum.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Almond Blossom, by Vincent van Gogh, completed in the year of 1890.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Gentle solo piano with soft celesta and a light string pad, bright and tender like spring sky, Japanese-tinged pentatonic touches, airy and hopeful. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

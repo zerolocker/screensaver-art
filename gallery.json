@@ -11141,7 +11141,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_The_Circus_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Circus, by Georges Seurat, completed in the year of 1891.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Belle Époque café-concert waltz for small salon orchestra: light cornet, pizzicato strings, glockenspiel and soft snare brushes, playful and bright, a gently turning circus ring. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/tidemand_gude_bridal_procession_hardangerfjord_animated.mp4",
@@ -11164,7 +11165,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Adolph_Tidemand_%26_Hans_Gude_-_Bridal_Procession_on_the_Hardangerfjord_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Bridal Procession on the Hardangerfjord, by Adolph Tidemand and Hans Gude, completed in the year of 1848.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Norwegian folk air on Hardanger fiddle with soft string orchestra and harp, sunny and serene, gentle rowing pulse, clear mountain air over calm fjord water. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/ruisdael_windmill_wijk_bij_duurstede_animated.mp4",
@@ -11187,7 +11189,8 @@
     "source_url": "https://www.rijksmuseum.nl/en/collection/SK-C-211",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Windmill at Wijk bij Duurstede, by Jacob van Ruisdael, completed in the year of 1668.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Dutch Golden Age consort: viola da gamba, theorbo and recorder, slow and contemplative in a warm minor key, broad clouded sky over a quiet river. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/bosch_ship_of_fools_animated.mp4",
@@ -11210,6 +11213,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:La_Nef_des_fous_-_J%C3%A9r%C3%B4me_Bosch_-_Mus%C3%A9e_du_Louvre_Peintures_RF_2218.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Ship of Fools, by Hieronymus Bosch, completed in the year of 1500.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Late medieval Flemish dance tune for lute, shawm, hurdy-gurdy and tabor, whimsical and slightly tipsy, a merry boat drifting on still water. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

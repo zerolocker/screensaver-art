@@ -11119,5 +11119,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Almond Blossom, by Vincent van Gogh, completed in the year of 1890.",
     "looping": false,
     "music_prompt": "Gentle solo piano with soft celesta and a light string pad, bright and tender like spring sky, Japanese-tinged pentatonic touches, airy and hopeful. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/seurat_the_circus_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/seurat_the_circus_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/seurat_the_circus_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/seurat_the_circus_640w.webp",
+    "title": "The Circus - Georges Seurat (AI Animated)",
+    "type": "video",
+    "date": "2026-12-10",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Georges Seurat",
+    "artist_dates": "1859–1891",
+    "original_title": "The Circus",
+    "original_date": "1891",
+    "museum": "Musée d'Orsay",
+    "credit_line": "Image: Wikimedia Commons, Georges Seurat - The Circus - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_The_Circus_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Circus, by Georges Seurat, completed in the year of 1891.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/tidemand_gude_bridal_procession_hardangerfjord_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/tidemand_gude_bridal_procession_hardangerfjord_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/tidemand_gude_bridal_procession_hardangerfjord_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/tidemand_gude_bridal_procession_hardangerfjord_640w.webp",
+    "title": "Bridal Procession on the Hardangerfjord - Adolph Tidemand and Hans Gude (AI Animated)",
+    "type": "video",
+    "date": "2026-12-10",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Adolph Tidemand and Hans Gude",
+    "artist_dates": "1814–1876",
+    "original_title": "Bridal Procession on the Hardangerfjord",
+    "original_date": "1848",
+    "museum": "National Museum of Art, Architecture and Design",
+    "credit_line": "Image: Wikimedia Commons, Adolph Tidemand & Hans Gude - Bridal Procession on the Hardangerfjord - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Adolph_Tidemand_%26_Hans_Gude_-_Bridal_Procession_on_the_Hardangerfjord_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Bridal Procession on the Hardangerfjord, by Adolph Tidemand and Hans Gude, completed in the year of 1848.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/ruisdael_windmill_wijk_bij_duurstede_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/ruisdael_windmill_wijk_bij_duurstede_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/ruisdael_windmill_wijk_bij_duurstede_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/ruisdael_windmill_wijk_bij_duurstede_640w.webp",
+    "title": "The Windmill at Wijk bij Duurstede - Jacob van Ruisdael (AI Animated)",
+    "type": "video",
+    "date": "2026-12-10",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Jacob van Ruisdael",
+    "artist_dates": "c. 1629–1682",
+    "original_title": "The Windmill at Wijk bij Duurstede",
+    "original_date": "c. 1668 - c. 1670",
+    "museum": "Rijksmuseum",
+    "credit_line": "On loan from the City of Amsterdam (A. van der Hoop Bequest)",
+    "source_url": "https://www.rijksmuseum.nl/en/collection/SK-C-211",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Windmill at Wijk bij Duurstede, by Jacob van Ruisdael, completed in the year of 1668.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/bosch_ship_of_fools_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/bosch_ship_of_fools_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/bosch_ship_of_fools_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/bosch_ship_of_fools_640w.webp",
+    "title": "Ship of Fools - Hieronymus Bosch (AI Animated)",
+    "type": "video",
+    "date": "2026-12-10",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Hieronymus Bosch",
+    "artist_dates": "c. 1450–1516",
+    "original_title": "Ship of Fools",
+    "original_date": "1500s",
+    "museum": "Louvre Museum",
+    "credit_line": "Image: Wikimedia Commons, La Nef des fous - Jérôme Bosch - Musée du Louvre Peintures RF 2218.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:La_Nef_des_fous_-_J%C3%A9r%C3%B4me_Bosch_-_Mus%C3%A9e_du_Louvre_Peintures_RF_2218.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Ship of Fools, by Hieronymus Bosch, completed in the year of 1500.",
+    "looping": false
   }
 ]

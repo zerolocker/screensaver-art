@@ -11237,7 +11237,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_The_Floor_Planers_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Floor Scrapers, by Gustave Caillebotte, completed in the year of 1875.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Steady 1870s Parisian workroom: solo piano in a calm repeating rhythm with low cello, unhurried and diligent, soft afternoon light on wood. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_officer_and_laughing_girl_animated.mp4",
@@ -11260,7 +11261,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_De_Soldaat_en_het_Lachende_Meisje_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Officer and Laughing Girl, by Johannes Vermeer, completed in the year of 1658.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Warm Dutch Golden Age interior: harpsichord with recorder and a soft baroque violin, light and amused, daylight through a leaded window. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_boy_bitten_by_a_lizard_animated.mp4",
@@ -11283,7 +11285,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Caravaggio_-_Boy_Bitten_by_a_Lizard.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Boy Bitten by a Lizard, by Caravaggio, completed in the year of 1593.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Dark early-Baroque chamber music: solo lute and viola da gamba, a few sharp plucked accents, tense and intimate, candlelit shadow. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/renoir_la_loge_animated.mp4",
@@ -11306,6 +11309,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:La_Loge_Pierre-Auguste_Renoir_1874.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled La Loge, by Pierre-Auguste Renoir, completed in the year of 1874.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Elegant 1870s Paris opera box: gentle string quartet with a light waltz lilt and a little harp, refined, romantic and glittering. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

@@ -11215,5 +11215,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Ship of Fools, by Hieronymus Bosch, completed in the year of 1500.",
     "looping": false,
     "music_prompt": "Late medieval Flemish dance tune for lute, shawm, hurdy-gurdy and tabor, whimsical and slightly tipsy, a merry boat drifting on still water. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/caillebotte_floor_scrapers_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/caillebotte_floor_scrapers_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/caillebotte_floor_scrapers_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/caillebotte_floor_scrapers_640w.webp",
+    "title": "The Floor Scrapers - Gustave Caillebotte (AI Animated)",
+    "type": "video",
+    "date": "2026-12-11",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Gustave Caillebotte",
+    "artist_dates": "1848–1894",
+    "original_title": "Les raboteurs de parquet",
+    "original_date": "1875",
+    "museum": "Musée d'Orsay",
+    "credit_line": "Image: Wikimedia Commons, Gustave Caillebotte - The Floor Planers - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_The_Floor_Planers_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Floor Scrapers, by Gustave Caillebotte, completed in the year of 1875.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_officer_and_laughing_girl_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_officer_and_laughing_girl_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_officer_and_laughing_girl_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_officer_and_laughing_girl_640w.webp",
+    "title": "Officer and Laughing Girl - Johannes Vermeer (AI Animated)",
+    "type": "video",
+    "date": "2026-12-11",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Johannes Vermeer",
+    "artist_dates": "1632–1675",
+    "original_title": "Officer and Laughing Girl",
+    "original_date": "1658",
+    "museum": "New York Art Resources Consortium",
+    "credit_line": "Image: Wikimedia Commons, Johannes Vermeer - De Soldaat en het Lachende Meisje - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_De_Soldaat_en_het_Lachende_Meisje_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Officer and Laughing Girl, by Johannes Vermeer, completed in the year of 1658.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_boy_bitten_by_a_lizard_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_boy_bitten_by_a_lizard_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_boy_bitten_by_a_lizard_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_boy_bitten_by_a_lizard_640w.webp",
+    "title": "Boy Bitten by a Lizard - Caravaggio (AI Animated)",
+    "type": "video",
+    "date": "2026-12-11",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Caravaggio",
+    "artist_dates": "1571–1610",
+    "original_title": "Boy Bitten by a Lizard",
+    "original_date": "c. 1593–1596",
+    "museum": "National Gallery",
+    "credit_line": "Image: Wikimedia Commons, Caravaggio - Boy Bitten by a Lizard.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Caravaggio_-_Boy_Bitten_by_a_Lizard.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Boy Bitten by a Lizard, by Caravaggio, completed in the year of 1593.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/renoir_la_loge_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/renoir_la_loge_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/renoir_la_loge_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/renoir_la_loge_640w.webp",
+    "title": "La Loge - Pierre-Auguste Renoir (AI Animated)",
+    "type": "video",
+    "date": "2026-12-11",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Pierre-Auguste Renoir",
+    "artist_dates": "1841–1919",
+    "original_title": "La loge",
+    "original_date": "1874",
+    "museum": "Courtauld Institute of Art",
+    "credit_line": "Image: Wikimedia Commons, La Loge Pierre-Auguste Renoir 1874.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:La_Loge_Pierre-Auguste_Renoir_1874.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled La Loge, by Pierre-Auguste Renoir, completed in the year of 1874.",
+    "looping": false
   }
 ]

@@ -11333,7 +11333,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Self-Portrait, by Vincent van Gogh, completed in the year of 1889.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Gentle late-Romantic chamber piece in a minor key: solo cello over soft rippling piano arpeggios, a hint of muted violin, introspective and warm, like a quiet Provençal afternoon. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/repin_they_did_not_expect_him_animated.mp4",
@@ -11356,7 +11357,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Ilya_Repin_Unexpected_visitors.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled They Did Not Expect Him, by Ilya Repin, completed in the year of 1888.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Tender nineteenth-century Russian salon music: unhurried upright piano with a melancholy balalaika and soft string quartet, hushed and hopeful, a quiet homecoming. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/raphael_madonna_del_prato_animated.mp4",
@@ -11379,7 +11381,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Raphael_-_Madonna_in_the_Meadow_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Madonna del Prato, by Raphael, completed in the year of 1505.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Serene High Renaissance consort: lute, recorder and viola da gamba in a pastoral major key, gentle and luminous, like a sunlit Umbrian meadow. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/velazquez_the_lunch_animated.mp4",
@@ -11402,6 +11405,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Diego_Velazquez_-_%D0%97%D0%B0%D0%B2%D1%82%D1%80%D0%B0%D0%BA_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Lunch, by Diego Velázquez, completed in the year of 1617.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Warm early-Baroque Spanish tavern music: baroque guitar strummed softly, a little vihuela and frame drum, relaxed and good-humoured, candlelit and intimate. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

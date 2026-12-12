@@ -11311,5 +11311,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled La Loge, by Pierre-Auguste Renoir, completed in the year of 1874.",
     "looping": false,
     "music_prompt": "Elegant 1870s Paris opera box: gentle string quartet with a light waltz lilt and a little harp, refined, romantic and glittering. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_self_portrait_1889_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_self_portrait_1889_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_self_portrait_1889_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_self_portrait_1889_640w.webp",
+    "title": "Self-Portrait - Vincent van Gogh (AI Animated)",
+    "type": "video",
+    "date": "2026-12-12",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Vincent van Gogh",
+    "artist_dates": "1853–1890",
+    "original_title": "Self-portrait",
+    "original_date": "1889",
+    "museum": "Musée d'Orsay",
+    "credit_line": "Image: Wikimedia Commons, Vincent van Gogh - Self-Portrait - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Self-Portrait, by Vincent van Gogh, completed in the year of 1889.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/repin_they_did_not_expect_him_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/repin_they_did_not_expect_him_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/repin_they_did_not_expect_him_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/repin_they_did_not_expect_him_640w.webp",
+    "title": "They Did Not Expect Him - Ilya Repin (AI Animated)",
+    "type": "video",
+    "date": "2026-12-12",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Ilya Repin",
+    "artist_dates": "1844–1930",
+    "original_title": "They Did Not Expect Him",
+    "original_date": "1888",
+    "museum": "Tretyakov Gallery",
+    "credit_line": "Image: Wikimedia Commons, Ilya Repin Unexpected visitors.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ilya_Repin_Unexpected_visitors.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled They Did Not Expect Him, by Ilya Repin, completed in the year of 1888.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/raphael_madonna_del_prato_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/raphael_madonna_del_prato_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/raphael_madonna_del_prato_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/raphael_madonna_del_prato_640w.webp",
+    "title": "Madonna del Prato - Raphael (AI Animated)",
+    "type": "video",
+    "date": "2026-12-12",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Raphael",
+    "artist_dates": "1483–1520",
+    "original_title": "Madonna del Prato",
+    "original_date": "1505–1506",
+    "museum": "Kunsthistorisches Museum",
+    "credit_line": "Image: Wikimedia Commons, Raphael - Madonna in the Meadow - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Raphael_-_Madonna_in_the_Meadow_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Madonna del Prato, by Raphael, completed in the year of 1505.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/velazquez_the_lunch_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/velazquez_the_lunch_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/velazquez_the_lunch_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/velazquez_the_lunch_640w.webp",
+    "title": "The Lunch - Diego Velázquez (AI Animated)",
+    "type": "video",
+    "date": "2026-12-12",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Diego Velázquez",
+    "artist_dates": "1599–1660",
+    "original_title": "The Lunch",
+    "original_date": "1617",
+    "museum": "Hermitage Museum",
+    "credit_line": "Image: Wikimedia Commons, Diego Velazquez - Завтрак - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Diego_Velazquez_-_%D0%97%D0%B0%D0%B2%D1%82%D1%80%D0%B0%D0%BA_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Lunch, by Diego Velázquez, completed in the year of 1617.",
+    "looping": false
   }
 ]

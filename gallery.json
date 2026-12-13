@@ -11407,5 +11407,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Lunch, by Diego Velázquez, completed in the year of 1617.",
     "looping": false,
     "music_prompt": "Warm early-Baroque Spanish tavern music: baroque guitar strummed softly, a little vihuela and frame drum, relaxed and good-humoured, candlelit and intimate. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_return_of_the_herd_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_return_of_the_herd_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_return_of_the_herd_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_return_of_the_herd_640w.webp",
+    "title": "The Return of the Herd - Pieter Bruegel the Elder (AI Animated)",
+    "type": "video",
+    "date": "2026-12-13",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Pieter Bruegel the Elder",
+    "artist_dates": "1520s–1569",
+    "original_title": "The Return of the Herd",
+    "original_date": "1565",
+    "museum": "Kunsthistorisches Museum",
+    "credit_line": "Image: Wikimedia Commons, The Return of the Herd.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Return_of_the_Herd.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Return of the Herd, by Pieter Bruegel the Elder, completed in the year of 1565.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/friedrich_two_men_contemplating_the_moon_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/friedrich_two_men_contemplating_the_moon_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/friedrich_two_men_contemplating_the_moon_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/friedrich_two_men_contemplating_the_moon_640w.webp",
+    "title": "Two Men Contemplating the Moon - Caspar David Friedrich (AI Animated)",
+    "type": "video",
+    "date": "2026-12-13",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Caspar David Friedrich",
+    "artist_dates": "1774–1840",
+    "original_title": "Two men contemplating the Moon",
+    "original_date": "1819–1820",
+    "museum": "Staatliche Kunstsammlungen Dresden",
+    "credit_line": "Image: Wikimedia Commons, Caspar David Friedrich - Two Men Contemplating the Moon - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Two_Men_Contemplating_the_Moon_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Two Men Contemplating the Moon, by Caspar David Friedrich, completed in the year of 1819.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/gauguin_vision_after_the_sermon_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/gauguin_vision_after_the_sermon_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/gauguin_vision_after_the_sermon_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/gauguin_vision_after_the_sermon_640w.webp",
+    "title": "Vision After the Sermon - Paul Gauguin (AI Animated)",
+    "type": "video",
+    "date": "2026-12-13",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Paul Gauguin",
+    "artist_dates": "1848–1903",
+    "original_title": "Vision After the Sermon",
+    "original_date": "1888",
+    "museum": "National Galleries Scotland",
+    "credit_line": "Image: Wikimedia Commons, La vision après le sermon (Paul Gauguin).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:La_vision_apr%C3%A8s_le_sermon_(Paul_Gauguin).jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Vision After the Sermon, by Paul Gauguin, completed in the year of 1888.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/hokusai_shichiri_beach_sagami_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/hokusai_shichiri_beach_sagami_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/hokusai_shichiri_beach_sagami_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/hokusai_shichiri_beach_sagami_640w.webp",
+    "title": "Shichiri Beach in Sagami Province - Katsushika Hokusai (AI Animated)",
+    "type": "video",
+    "date": "2026-12-13",
+    "tags": [
+      "Japanese"
+    ],
+    "source": "real_artwork",
+    "artist": "Katsushika Hokusai",
+    "artist_dates": "1760–1849",
+    "original_title": "Het strand van Shichiri-ga-hama in de provincie Sagami",
+    "original_date": "1830 - 1834",
+    "museum": "Rijksmuseum",
+    "credit_line": "Purchased with the support of the Vereniging Rembrandt and the Ministerie van Onderwijs, Kunsten en Wetenschappen",
+    "source_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1956-731",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Shichiri Beach in Sagami Province, by Katsushika Hokusai, completed in the year of 1830.",
+    "looping": false
   }
 ]

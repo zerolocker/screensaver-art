@@ -11429,7 +11429,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:The_Return_of_the_Herd.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Return of the Herd, by Pieter Bruegel the Elder, completed in the year of 1565.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Late autumn in the Flemish countryside: recorder, lute and viola da gamba in a plain Renaissance dance, earthy and unhurried, cattle-paced. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/friedrich_two_men_contemplating_the_moon_animated.mp4",
@@ -11452,7 +11453,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Two_Men_Contemplating_the_Moon_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Two Men Contemplating the Moon, by Caspar David Friedrich, completed in the year of 1819.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "German Romantic moonlit night: hushed solo piano and low cello in a slow minor key, contemplative and tender, soft and still. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/gauguin_vision_after_the_sermon_animated.mp4",
@@ -11475,7 +11477,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:La_vision_apr%C3%A8s_le_sermon_(Paul_Gauguin).jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Vision After the Sermon, by Paul Gauguin, completed in the year of 1888.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Breton village after Sunday mass: solemn harmonium chords, a low bombarde-like oboe line and soft hand drum, warm and devout with a quiet rustic folk lilt. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/hokusai_shichiri_beach_sagami_animated.mp4",
@@ -11498,6 +11501,7 @@
     "source_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1956-731",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Shichiri Beach in Sagami Province, by Katsushika Hokusai, completed in the year of 1830.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Edo-period seashore under Mount Fuji: shakuhachi over gently plucked koto, sparse taiko brushes like breaking surf, airy and clear. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

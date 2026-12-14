@@ -11525,7 +11525,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_The_Blind_Girl,_1854-56.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Blind Girl, by John Everett Millais, completed in the year of 1856.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Gentle English pastoral: concertina, solo violin and soft harp over warm low strings, tender and hopeful like sunlight after rain in a green meadow. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/goya_manuel_osorio_animated.mp4",
@@ -11548,7 +11549,8 @@
     "source_url": "https://www.metmuseum.org/art/collection/search/436545",
     "license": "CC0",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Manuel Osorio Manrique de Zuñiga, by Francisco Goya, completed in the year of 1787.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Delicate late-18th-century Spanish chamber music: classical guitar and harpsichord with a light string trio, playful and courtly, a child's game in a quiet salon. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/altdorfer_battle_of_alexander_at_issus_animated.mp4",
@@ -11571,7 +11573,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_Altdorfer_-_Schlacht_bei_Issus_(Alte_Pinakothek,_M%C3%BCnchen)_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Battle of Alexander at Issus, by Albrecht Altdorfer, completed in the year of 1529.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Grand Renaissance consort: sackbuts, low recorders and a slow frame drum under sustained viols, majestic and awed rather than violent, a vast sky over an ancient battlefield. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/courbet_bonjour_monsieur_courbet_animated.mp4",
@@ -11594,6 +11597,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:PeinturesMus%C3%A9eFabre077-Courbet.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Bonjour, Monsieur Courbet, by Gustave Courbet, completed in the year of 1854.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Sunny 19th-century French countryside: acoustic guitar, clarinet and pizzicato strings with a light wooden percussion pulse, friendly and unhurried, a greeting on a dusty country road. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

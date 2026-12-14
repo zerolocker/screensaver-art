@@ -11503,5 +11503,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Shichiri Beach in Sagami Province, by Katsushika Hokusai, completed in the year of 1830.",
     "looping": false,
     "music_prompt": "Edo-period seashore under Mount Fuji: shakuhachi over gently plucked koto, sparse taiko brushes like breaking surf, airy and clear. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/millais_the_blind_girl_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/millais_the_blind_girl_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/millais_the_blind_girl_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/millais_the_blind_girl_640w.webp",
+    "title": "The Blind Girl - John Everett Millais (AI Animated)",
+    "type": "video",
+    "date": "2026-12-14",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "John Everett Millais",
+    "artist_dates": "1829–1896",
+    "original_title": "The Blind Girl",
+    "original_date": "1856",
+    "museum": "Birmingham Museums Trust",
+    "credit_line": "Image: Wikimedia Commons, John Everett Millais - The Blind Girl, 1854-56.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_The_Blind_Girl,_1854-56.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Blind Girl, by John Everett Millais, completed in the year of 1856.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/goya_manuel_osorio_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/goya_manuel_osorio_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/goya_manuel_osorio_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/goya_manuel_osorio_640w.webp",
+    "title": "Manuel Osorio Manrique de Zuñiga - Francisco Goya (AI Animated)",
+    "type": "video",
+    "date": "2026-12-14",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Francisco Goya",
+    "artist_dates": "1746–1828",
+    "original_title": "Manuel Osorio Manrique de Zuñiga",
+    "original_date": "1787–88",
+    "museum": "The Metropolitan Museum of Art",
+    "credit_line": "The Jules Bache Collection, 1949",
+    "source_url": "https://www.metmuseum.org/art/collection/search/436545",
+    "license": "CC0",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Manuel Osorio Manrique de Zuñiga, by Francisco Goya, completed in the year of 1787.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/altdorfer_battle_of_alexander_at_issus_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/altdorfer_battle_of_alexander_at_issus_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/altdorfer_battle_of_alexander_at_issus_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/altdorfer_battle_of_alexander_at_issus_640w.webp",
+    "title": "The Battle of Alexander at Issus - Albrecht Altdorfer (AI Animated)",
+    "type": "video",
+    "date": "2026-12-14",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Albrecht Altdorfer",
+    "artist_dates": "1480–1538",
+    "original_title": "The Battle of Alexander at Issus",
+    "original_date": "1529",
+    "museum": "Bavarian State Painting Collections",
+    "credit_line": "Image: Wikimedia Commons, Albrecht Altdorfer - Schlacht bei Issus (Alte Pinakothek, München) - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_Altdorfer_-_Schlacht_bei_Issus_(Alte_Pinakothek,_M%C3%BCnchen)_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Battle of Alexander at Issus, by Albrecht Altdorfer, completed in the year of 1529.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/courbet_bonjour_monsieur_courbet_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/courbet_bonjour_monsieur_courbet_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/courbet_bonjour_monsieur_courbet_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/courbet_bonjour_monsieur_courbet_640w.webp",
+    "title": "Bonjour, Monsieur Courbet - Gustave Courbet (AI Animated)",
+    "type": "video",
+    "date": "2026-12-14",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Gustave Courbet",
+    "artist_dates": "1819–1877",
+    "original_title": "The Meeting, or Bonjour, Monsieur Courbet!",
+    "original_date": "1854",
+    "museum": "Musée Fabre",
+    "credit_line": "Image: Wikimedia Commons, PeinturesMuséeFabre077-Courbet.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:PeinturesMus%C3%A9eFabre077-Courbet.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Bonjour, Monsieur Courbet, by Gustave Courbet, completed in the year of 1854.",
+    "looping": false
   }
 ]

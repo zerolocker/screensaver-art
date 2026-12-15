@@ -11599,5 +11599,96 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Bonjour, Monsieur Courbet, by Gustave Courbet, completed in the year of 1854.",
     "looping": false,
     "music_prompt": "Sunny 19th-century French countryside: acoustic guitar, clarinet and pizzicato strings with a light wooden percussion pulse, friendly and unhurried, a greeting on a dusty country road. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/david_napoleon_in_his_study_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/david_napoleon_in_his_study_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/david_napoleon_in_his_study_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/david_napoleon_in_his_study_animated_640w.webp",
+    "title": "The Emperor Napoleon in His Study at the Tuileries - Jacques-Louis David (AI Animated)",
+    "type": "video",
+    "date": "2026-12-15",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Jacques-Louis David",
+    "artist_dates": "1748–1825",
+    "original_title": "The Emperor Napoleon in His Study at the Tuileries",
+    "original_date": "1812",
+    "museum": "National Gallery of Art",
+    "credit_line": "Samuel H. Kress Collection",
+    "source_url": "https://www.nga.gov/collection/art-object-page.46114.html",
+    "license": "CC0",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Emperor Napoleon in His Study at the Tuileries, by Jacques-Louis David, completed in the year of 1812.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/manet_the_fifer_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/manet_the_fifer_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/manet_the_fifer_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/manet_the_fifer_animated_640w.webp",
+    "title": "The Fifer - Édouard Manet (AI Animated)",
+    "type": "video",
+    "date": "2026-12-15",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Édouard Manet",
+    "artist_dates": "1832–1883",
+    "original_title": "The Fifer",
+    "original_date": "1866",
+    "museum": "Musée d'Orsay",
+    "credit_line": "Image: Wikimedia Commons, Manet, Edouard - Young Flautist, or The Fifer, 1866 (2).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Manet,_Edouard_-_Young_Flautist,_or_The_Fifer,_1866_(2).jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Fifer, by Édouard Manet, completed in the year of 1866.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_girl_with_the_wine_glass_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_girl_with_the_wine_glass_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_girl_with_the_wine_glass_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_girl_with_the_wine_glass_animated_640w.webp",
+    "title": "The Girl with the Wine Glass - Johannes Vermeer (AI Animated)",
+    "type": "video",
+    "date": "2026-12-15",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Johannes Vermeer",
+    "artist_dates": "1632–1675",
+    "original_title": "The Girl with the Wine Glass",
+    "original_date": "1658–1659",
+    "museum": "Herzog Anton Ulrich Museum",
+    "credit_line": "Image: Wikimedia Commons, Johannes Vermeer - The Girl with the Wine Glass - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Girl_with_the_Wine_Glass_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Girl with the Wine Glass, by Johannes Vermeer, completed in the year of 1658.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/safavid_royal_horse_inspection_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/safavid_royal_horse_inspection_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/safavid_royal_horse_inspection_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/safavid_royal_horse_inspection_animated_640w.webp",
+    "title": "Royal Horse Inspection - 'Aliquli Jabbadar (AI Animated)",
+    "type": "video",
+    "date": "2026-12-15",
+    "tags": [
+      "Islamic"
+    ],
+    "source": "real_artwork",
+    "artist": "'Aliquli Jabbadar",
+    "original_title": "Royal Horse Inspection",
+    "original_date": "Safavid dynasty (1501–1722), late 17th century",
+    "museum": "Art Institute of Chicago",
+    "credit_line": "Lucy Maud Buckingham Collection",
+    "source_url": "https://www.artic.edu/artworks/76869",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Royal Horse Inspection, by 'Aliquli Jabbadar, completed in the year of late 17th century.",
+    "looping": false
   }
 ]

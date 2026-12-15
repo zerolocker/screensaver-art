@@ -1,26 +1,43 @@
 'use client'
 
 import Image from 'next/image'
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { ArtVideo } from '@screensaver-art/ui'
 import type { CatalogPiece } from '@/lib/gallery-catalog'
+
+/** The clip fades in over the still once it is playing. */
+const FADE_MS = 400
 
 /**
  * The player on a piece page: one clip, loaded eagerly, in the same monitor
  * frame as the homepage but without rotating. The piece's still (or its
- * gradient) shows while the clip buffers. A portrait (9:16) clip plays whole on
- * the dark wall (ArtVideo); its still already shows the painting on that wall.
+ * gradient) shows while the clip buffers, then the clip fades in over it. A
+ * portrait (9:16) clip plays whole on the dark wall (ArtVideo).
+ *
+ * The still is `thumb`, the clip's first frame framed the way ArtVideo shows
+ * the clip, so the art doesn't jump when the clip takes over. Not `og_img`: for
+ * a real painting that is the whole painting, while the clip is Omni's crop.
+ * `og_img` stays for share cards.
  */
 export function PieceStage({ piece }: { piece: CatalogPiece }) {
   const videoRef = useRef<HTMLVideoElement>(null)
+  const [playing, setPlaying] = useState(false)
+  const still = piece.thumbUrl ?? piece.posterUrl
 
   // React's `muted` attribute is unreliable and the MP4s have audio, so force it
-  // or autoplay is refused.
+  // or autoplay is refused. If autoplay is refused anyway, the still stays.
   useEffect(() => {
     const video = videoRef.current
     if (!video) return
+    let cancelled = false
     video.muted = true
-    video.play().catch(() => {})
+    video.play().then(
+      () => !cancelled && setPlaying(true),
+      () => {},
+    )
+    return () => {
+      cancelled = true
+    }
   }, [])
 
   return (
@@ -34,9 +51,9 @@ export function PieceStage({ piece }: { piece: CatalogPiece }) {
         style={{ transform: 'translate(-50%,0) scale(1.06)', filter: 'blur(48px) saturate(1.55)', opacity: 0.5 }}
       >
         <div className="absolute inset-0" style={{ background: piece.gradient }} />
-        {piece.posterUrl && (
+        {still && (
           // Blurred heavily, so the smallest variant will do.
-          <Image src={piece.posterUrl} alt="" fill sizes="256px" className="object-cover" />
+          <Image src={still} alt="" fill sizes="256px" className="object-cover" />
         )}
       </div>
 
@@ -57,10 +74,10 @@ export function PieceStage({ piece }: { piece: CatalogPiece }) {
             className="relative w-full overflow-hidden rounded-[7px]"
             style={{ aspectRatio: '16 / 9', background: piece.gradient }}
           >
-            {piece.posterUrl && (
+            {still && (
               // The LCP element, so eager and priority-hinted.
               <Image
-                src={piece.posterUrl}
+                src={still}
                 alt={`${piece.name} — a still from the animation`}
                 fill
                 sizes="(max-width: 1080px) 100vw, 1040px"
@@ -71,13 +88,13 @@ export function PieceStage({ piece }: { piece: CatalogPiece }) {
             <ArtVideo
               ref={videoRef}
               src={piece.src}
-              poster={piece.posterUrl ?? undefined}
               muted
               loop
               playsInline
               autoPlay
               preload="auto"
               className="absolute inset-0 h-full w-full object-cover"
+              style={{ opacity: playing ? 1 : 0, transition: `opacity ${FADE_MS}ms ease-out` }}
             />
             <div
               aria-hidden

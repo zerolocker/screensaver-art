@@ -1,7 +1,7 @@
 #!/usr/bin/env node
-// Publish one finished piece: make the three web images from the 4K still,
-// upload them and the video to R2 under keys that are never overwritten, and
-// append the `gallery.json` entry.
+// Publish one finished piece: make the web images (two from the 4K still, the
+// grid thumb from the clip), upload them and the video to R2 under keys that are
+// never overwritten, and append the `gallery.json` entry.
 //
 //   node curation/publish-piece.mjs \
 //     --still gallery/<name>_4k.webp --video gallery/<name>_animated.mp4 \
@@ -20,7 +20,12 @@
 // Uploaded to R2 (the 4K master is not):
 //   <stem>_2k.webp    -> img     archival high-res copy
 //   <stem>_720p.jpeg  -> og_img  social cards (JPEG: crawlers and satori handle WebP badly)
-//   <stem>_640w.webp  -> thumb   the /gallery grid
+//   <stem>_{animated,looping}_640w.webp -> thumb   the /gallery grid and the app's
+//                        cards: the clip's first frame, so a tile doesn't jump
+//                        when its clip starts on hover. A real painting's 4K
+//                        still is the whole painting, but its clip is Omni's
+//                        16:9 or 9:16 crop of it. A portrait frame is centred
+//                        on the dark wall, as the players show it.
 //   <stem>_{animated,looping}.mp4 -> src
 //
 // Requires: ffmpeg, and CLOUDFLARE_API_TOKEN via curation/with-secrets.sh.
@@ -45,6 +50,8 @@ function constList(name) {
 const PROVENANCE = constList('PROVENANCE_FIELDS')
 const REQUIRED = constList('REQUIRED_PROVENANCE_FIELDS')
 const LICENSES = constList('ART_LICENSES')
+const WALL = readFileSync(path.join(ROOT, 'packages/constants/src/video.ts'), 'utf8')
+  .match(/export const PORTRAIT_WALL = '#([0-9a-f]{6})'/i)?.[1] ?? die('could not parse PORTRAIT_WALL from packages/constants/src/video.ts')
 
 const USAGE = `usage: node curation/publish-piece.mjs \\
   --still <4k.webp> --video <mp4> --title <title> --tag <wing> \\
@@ -172,22 +179,25 @@ if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) die(`--date must be YYYY-MM-DD, got "${da
 
 const dir = path.dirname(still)
 // The key's suffix comes from `looping`, not the local filename.
-const videoKey = `gallery/${stem}${looping ? '_looping' : '_animated'}.mp4`
+const clipStem = `${stem}${looping ? '_looping' : '_animated'}`
+const videoKey = `gallery/${clipStem}.mp4`
 
-/** field -> the derivative that fills it. */
+/** field -> the derivative that fills it, from the still or the clip's first frame. */
 const derivatives = [
   {
-    field: 'img', file: path.join(dir, `${stem}_2k.webp`), key: `gallery/${stem}_2k.webp`,
+    field: 'img', from: still, file: path.join(dir, `${stem}_2k.webp`), key: `gallery/${stem}_2k.webp`,
     ct: 'image/webp', filter: 'scale=2048:-2', extra: ['-quality', '86'],
   },
   {
-    field: 'og_img', file: path.join(dir, `${stem}_720p.jpeg`), key: `gallery/${stem}_720p.jpeg`,
+    field: 'og_img', from: still, file: path.join(dir, `${stem}_720p.jpeg`), key: `gallery/${stem}_720p.jpeg`,
     ct: 'image/jpeg', extra: ['-q:v', '4'],
     filter: 'scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720',
   },
   {
-    field: 'thumb', file: path.join(dir, `${stem}_640w.webp`), key: `gallery/${stem}_640w.webp`,
-    ct: 'image/webp', filter: 'scale=640:-2', extra: ['-quality', '82'],
+    field: 'thumb', from: video, file: path.join(dir, `${clipStem}_640w.webp`), key: `gallery/${clipStem}_640w.webp`,
+    ct: 'image/webp', extra: ['-frames:v', '1', '-quality', '82'],
+    filter: 'scale=640:360:force_original_aspect_ratio=decrease:force_divisible_by=2,' +
+      `pad=640:360:(ow-iw)/2:(oh-ih)/2:color=0x${WALL}`,
   },
 ]
 
@@ -224,7 +234,7 @@ process.stdout.write(`publishing "${opts.title}"\n  stem ${stem} · ${looping ? 
 // 1. Derive (local, before touching the network).
 for (const d of derivatives) {
   const r = spawnSync('ffmpeg',
-    ['-v', 'error', '-y', '-i', still, '-vf', d.filter, ...d.extra, d.file],
+    ['-v', 'error', '-y', '-i', d.from, '-vf', d.filter, ...d.extra, d.file],
     { encoding: 'utf8' })
   if (r.status !== 0 || !existsSync(d.file) || statSync(d.file).size === 0) {
     die(`ffmpeg failed for ${d.field} (${path.basename(d.file)}):\n${r.stderr || r.stdout || ''}`)
@@ -268,7 +278,7 @@ const entry = {
   src: BASE + videoKey,
   img: BASE + `gallery/${stem}_2k.webp`,
   og_img: BASE + `gallery/${stem}_720p.jpeg`,
-  thumb: BASE + `gallery/${stem}_640w.webp`,
+  thumb: BASE + derivatives.find((d) => d.field === 'thumb').key,
   title: opts.title,
   type: 'video',
   date,

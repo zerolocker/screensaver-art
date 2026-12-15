@@ -9,7 +9,8 @@ export interface ArtItem {
   type: string
   date?: string
   // The 640-wide WebP still on R2: the website's grid and the app's gallery
-  // poster. A portrait piece's still shows it whole on the dark wall.
+  // poster. It is the clip's first frame (a portrait clip centred on the dark
+  // wall), so a card doesn't jump when its clip starts playing.
   thumb?: string
   // One tag from TAG_ORDER, for the filter pills. Missing means "Misc".
   tags?: string[]

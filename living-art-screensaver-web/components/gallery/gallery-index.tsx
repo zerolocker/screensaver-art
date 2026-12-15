@@ -51,10 +51,8 @@ export function GalleryIndex({ page }: { page: number }) {
 
       <section className="mx-auto max-w-[1340px] px-[22px] pb-[16px] sm:px-[30px]">
         <div className="mb-[16px] flex items-baseline justify-between gap-4">
-          <h2 className="m-0 font-serif text-[22px] font-semibold text-foreground">
-            {isFirst ? 'Newest first' : `Page ${page}`}
-          </h2>
-          <span className="font-mono text-[12px] text-muted-foreground-subtle">
+          {!isFirst && <h2 className="m-0 font-serif text-[22px] font-semibold text-foreground">Page {page}</h2>}
+          <span className="ml-auto font-mono text-[12px] text-muted-foreground-subtle">
             {(page - 1) * GALLERY_PAGE_SIZE + 1}–{(page - 1) * GALLERY_PAGE_SIZE + pieces.length} of{' '}
             {ALL_PIECES.length}
           </span>

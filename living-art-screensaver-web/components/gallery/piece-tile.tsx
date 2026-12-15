@@ -19,6 +19,12 @@ import type { CatalogPiece } from '@/lib/gallery-catalog'
 
 /** Continuous on-screen time a poster-less tile must earn before it loads. */
 const DWELL_MS = 600
+/**
+ * The clip fades in over the still once it is playing, and back out on leave.
+ * The still is the clip's first frame, so the fade only smooths small
+ * differences (encoding, and the frame the clip had reached on leave).
+ */
+const FADE_MS = 300
 /** Hard ceiling on poster-less tiles playing at once, across the whole page. */
 const MAX_AUTOPLAY = 4
 
@@ -79,7 +85,11 @@ export interface PieceTileProps {
 export function PieceTile({ piece, priority = false, aspect = '16 / 10' }: PieceTileProps) {
   const rootRef = useRef<HTMLAnchorElement>(null)
   const videoRef = useRef<HTMLVideoElement>(null)
+  // `live`: the tile wants its clip. `mounted`: the <video> exists (it stays
+  // through the fade-out). `playing`: it has frames to show, so it can fade in.
   const [live, setLive] = useState(false)
+  const [mounted, setMounted] = useState(false)
+  const [playing, setPlaying] = useState(false)
   const hasPoster = piece.thumbUrl !== null
 
   // Poster-less tiles: earn a video by sitting on screen, then holding a slot.
@@ -120,14 +130,36 @@ export function PieceTile({ piece, priority = false, aspect = '16 / 10' }: Piece
     }
   }, [hasPoster])
 
-  // The MP4s have audio, so force `muted` on the element or autoplay is refused.
+  // Mount on demand; unmount only once the fade-out has finished.
   useEffect(() => {
-    if (!live) return
+    if (live) {
+      setMounted(true)
+      return
+    }
+    const t = setTimeout(() => {
+      setMounted(false)
+      setPlaying(false)
+    }, FADE_MS)
+    return () => clearTimeout(t)
+  }, [live])
+
+  // The MP4s have audio, so force `muted` on the element or autoplay is refused.
+  // A hover back during the fade-out finds the clip still playing: play()
+  // resolves at once and it fades back in.
+  useEffect(() => {
+    if (!live || !mounted) return
     const video = videoRef.current
     if (!video) return
+    let cancelled = false
     video.muted = true
-    video.play().catch(() => {})
-  }, [live])
+    video.play().then(
+      () => !cancelled && setPlaying(true),
+      () => {},
+    )
+    return () => {
+      cancelled = true
+    }
+  }, [live, mounted])
 
   // Mouse hover only: on a phone a tap opens the piece page instead.
   const onPointerEnter = useCallback(
@@ -167,11 +199,10 @@ export function PieceTile({ piece, priority = false, aspect = '16 / 10' }: Piece
           className="object-cover"
         />
       )}
-      {live && (
+      {mounted && (
         <ArtVideo
           ref={videoRef}
           src={piece.src}
-          poster={piece.thumbUrl ?? undefined}
           muted
           loop
           playsInline
@@ -179,6 +210,7 @@ export function PieceTile({ piece, priority = false, aspect = '16 / 10' }: Piece
           aria-hidden
           tabIndex={-1}
           className="absolute inset-0 h-full w-full object-cover"
+          style={{ opacity: live && playing ? 1 : 0, transition: `opacity ${FADE_MS}ms ease-out` }}
         />
       )}
       <span

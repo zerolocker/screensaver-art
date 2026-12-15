@@ -11621,7 +11621,8 @@
     "source_url": "https://www.nga.gov/collection/art-object-page.46114.html",
     "license": "CC0",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Emperor Napoleon in His Study at the Tuileries, by Jacques-Louis David, completed in the year of 1812.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Stately Empire-era chamber music: string quartet with a soft fortepiano, measured and dignified, candlelit late-night study, quiet ticking pulse. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/manet_the_fifer_animated.mp4",
@@ -11644,7 +11645,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Manet,_Edouard_-_Young_Flautist,_or_The_Fifer,_1866_(2).jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Fifer, by Édouard Manet, completed in the year of 1866.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Light French military-band charm on a small scale: solo fife-like flute melody over pizzicato strings and a soft snare brush, youthful and poised. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_girl_with_the_wine_glass_animated.mp4",
@@ -11667,7 +11669,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Girl_with_the_Wine_Glass_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Girl with the Wine Glass, by Johannes Vermeer, completed in the year of 1658.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Gentle Dutch Golden Age consort: lute, viola da gamba and recorder, warm and intimate, a playful courtly flirtation in soft window light. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/safavid_royal_horse_inspection_animated.mp4",
@@ -11689,6 +11692,7 @@
     "source_url": "https://www.artic.edu/artworks/76869",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Royal Horse Inspection, by 'Aliquli Jabbadar, completed in the year of late 17th century.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Persian court music: santur and tar over a steady daf frame-drum rhythm, bright and ceremonial, horses paraded before a royal pavilion. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

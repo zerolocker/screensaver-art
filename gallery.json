@@ -11716,7 +11716,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Magpie, by Claude Monet, completed in the year of 1868.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Impressionist sunlit snow in Normandy: delicate solo piano with soft celesta and muted strings, bright, airy and hushed, gentle winter glow. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_conversion_on_the_way_to_damascus_animated.mp4",
@@ -11739,7 +11740,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Conversion_on_the_Way_to_Damascus-Caravaggio_(c.1600-1).jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Conversion on the Way to Damascus, by Caravaggio, completed in the year of 1600.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Baroque chiaroscuro and sudden revelation: slow organ continuo, sustained viola da gamba and a lone baroque violin, grave and luminous, candlelit chapel stillness. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/madox_brown_the_last_of_england_animated.mp4",
@@ -11762,7 +11764,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Madox_Brown_-_The_Last_of_England_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Last of England, by Ford Madox Brown, completed in the year of 1852.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Victorian emigrants leaving England by sea: wistful solo cello over soft string quartet, gentle rolling harmonium, grey wind-swept melancholy with quiet resolve. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/hokusai_snowy_morning_koishikawa_animated.mp4",
@@ -11785,6 +11788,7 @@
     "source_url": "https://www.rijksmuseum.nl/en/collection/AK-MAK-1588",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Snowy Morning at Koishikawa, by Katsushika Hokusai, completed in the year of 1830.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Edo-period snowy morning overlooking Mount Fuji: sparse koto plucks, breathy shakuhachi, soft temple bell, cool and serene with quiet winter air. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

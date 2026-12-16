@@ -11694,5 +11694,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Royal Horse Inspection, by 'Aliquli Jabbadar, completed in the year of late 17th century.",
     "looping": false,
     "music_prompt": "Persian court music: santur and tar over a steady daf frame-drum rhythm, bright and ceremonial, horses paraded before a royal pavilion. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/monet_the_magpie_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/monet_the_magpie_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/monet_the_magpie_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/monet_the_magpie_animated_640w.webp",
+    "title": "The Magpie - Claude Monet (AI Animated)",
+    "type": "video",
+    "date": "2026-12-16",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Claude Monet",
+    "artist_dates": "1840–1926",
+    "original_title": "The Magpie",
+    "original_date": "1868",
+    "museum": "Musée d'Orsay",
+    "credit_line": "Image: Wikimedia Commons, Claude Monet - The Magpie - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Magpie, by Claude Monet, completed in the year of 1868.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_conversion_on_the_way_to_damascus_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_conversion_on_the_way_to_damascus_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_conversion_on_the_way_to_damascus_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_conversion_on_the_way_to_damascus_animated_640w.webp",
+    "title": "Conversion on the Way to Damascus - Caravaggio (AI Animated)",
+    "type": "video",
+    "date": "2026-12-16",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Caravaggio",
+    "artist_dates": "1571–1610",
+    "original_title": "Conversion on the Way to Damascus",
+    "original_date": "1600–1601",
+    "museum": "Santa Maria del Popolo",
+    "credit_line": "Image: Wikimedia Commons, Conversion on the Way to Damascus-Caravaggio (c.1600-1).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Conversion_on_the_Way_to_Damascus-Caravaggio_(c.1600-1).jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Conversion on the Way to Damascus, by Caravaggio, completed in the year of 1600.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/madox_brown_the_last_of_england_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/madox_brown_the_last_of_england_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/madox_brown_the_last_of_england_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/madox_brown_the_last_of_england_animated_640w.webp",
+    "title": "The Last of England - Ford Madox Brown (AI Animated)",
+    "type": "video",
+    "date": "2026-12-16",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Ford Madox Brown",
+    "artist_dates": "1821–1893",
+    "original_title": "The Last of England",
+    "original_date": "1852–1855",
+    "museum": "Birmingham Museums Trust",
+    "credit_line": "Image: Wikimedia Commons, Ford Madox Brown - The Last of England - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Madox_Brown_-_The_Last_of_England_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Last of England, by Ford Madox Brown, completed in the year of 1852.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/hokusai_snowy_morning_koishikawa_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/hokusai_snowy_morning_koishikawa_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/hokusai_snowy_morning_koishikawa_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/hokusai_snowy_morning_koishikawa_animated_640w.webp",
+    "title": "Snowy Morning at Koishikawa - Katsushika Hokusai (AI Animated)",
+    "type": "video",
+    "date": "2026-12-16",
+    "tags": [
+      "Japanese"
+    ],
+    "source": "real_artwork",
+    "artist": "Katsushika Hokusai",
+    "artist_dates": "1760–1849",
+    "original_title": "Besneeuwde ochtend in Koishikawa",
+    "original_date": "c. 1830 - c. 1835",
+    "museum": "Rijksmuseum",
+    "credit_line": "On loan from the Royal Asian Art Society in The Netherlands (Maartje Draak bequest, 1996)",
+    "source_url": "https://www.rijksmuseum.nl/en/collection/AK-MAK-1588",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Snowy Morning at Koishikawa, by Katsushika Hokusai, completed in the year of 1830.",
+    "looping": false
   }
 ]

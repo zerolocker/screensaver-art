@@ -11812,7 +11812,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Friedrich,_Caspar_David_-_M%C3%B6nch_am_Meer_-_Alte_Nationalgalerie_in_Berlin.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Monk by the Sea, by Caspar David Friedrich, completed in the year of 1808.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Sparse Romantic solo cello and soft sustained string pad over distant low surf, vast and contemplative, grey northern sea under endless sky. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/delacroix_women_of_algiers_animated.mp4",
@@ -11835,7 +11836,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Femmes_d%27Alger_dans_leur_appartement,_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3824.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Women of Algiers, by Eugène Delacroix, completed in the year of 1834.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Languid North African oud and qanun over soft frame-drum and a low ney, warm and unhurried like a shaded afternoon interior, hookah-smoke calm. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/durer_knight_death_and_the_devil_animated.mp4",
@@ -11857,7 +11859,8 @@
     "source_url": "https://www.rijksmuseum.nl/en/collection/RP-P-OB-1269",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Knight, Death and the Devil, by Albrecht Dürer, completed in the year of 1513.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Austere German Renaissance viol consort with a slow muffled drum like steady hoofbeats, solemn and resolute, a lone rider through a dark wood. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_dull_gret_animated.mp4",
@@ -11880,6 +11883,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Dulle_Griet,_by_Pieter_Brueghel_(I).jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Dull Gret, by Pieter Bruegel the Elder, completed in the year of 1561.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Flemish Renaissance consort of crumhorns, sackbut and rattling tabor with a nervous hurdy-gurdy drone, restless and darkly playful under a burning sky. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

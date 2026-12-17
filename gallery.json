@@ -11790,5 +11790,96 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Snowy Morning at Koishikawa, by Katsushika Hokusai, completed in the year of 1830.",
     "looping": false,
     "music_prompt": "Edo-period snowy morning overlooking Mount Fuji: sparse koto plucks, breathy shakuhachi, soft temple bell, cool and serene with quiet winter air. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/friedrich_monk_by_the_sea_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/friedrich_monk_by_the_sea_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/friedrich_monk_by_the_sea_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/friedrich_monk_by_the_sea_animated_640w.webp",
+    "title": "The Monk by the Sea - Caspar David Friedrich (AI Animated)",
+    "type": "video",
+    "date": "2026-12-17",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Caspar David Friedrich",
+    "artist_dates": "1774–1840",
+    "original_title": "The Monk by the Sea",
+    "original_date": "1808–1810",
+    "museum": "Alte Nationalgalerie",
+    "credit_line": "Image: Wikimedia Commons, Friedrich, Caspar David - Mönch am Meer - Alte Nationalgalerie in Berlin.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Friedrich,_Caspar_David_-_M%C3%B6nch_am_Meer_-_Alte_Nationalgalerie_in_Berlin.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Monk by the Sea, by Caspar David Friedrich, completed in the year of 1808.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/delacroix_women_of_algiers_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/delacroix_women_of_algiers_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/delacroix_women_of_algiers_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/delacroix_women_of_algiers_animated_640w.webp",
+    "title": "The Women of Algiers - Eugène Delacroix (AI Animated)",
+    "type": "video",
+    "date": "2026-12-17",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Eugène Delacroix",
+    "artist_dates": "1798–1863",
+    "original_title": "The Women of Algiers",
+    "original_date": "1834",
+    "museum": "Louvre Museum",
+    "credit_line": "Image: Wikimedia Commons, Femmes d'Alger dans leur appartement, Eugène Delacroix - Musée du Louvre Peintures INV 3824.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Femmes_d%27Alger_dans_leur_appartement,_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3824.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Women of Algiers, by Eugène Delacroix, completed in the year of 1834.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/durer_knight_death_and_the_devil_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/durer_knight_death_and_the_devil_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/durer_knight_death_and_the_devil_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/durer_knight_death_and_the_devil_animated_640w.webp",
+    "title": "Knight, Death and the Devil - Albrecht Dürer (AI Animated)",
+    "type": "video",
+    "date": "2026-12-17",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Albrecht Dürer",
+    "artist_dates": "1471–1528",
+    "original_title": "Knight, Death, and the Devil",
+    "original_date": "1513",
+    "museum": "Rijksmuseum",
+    "source_url": "https://www.rijksmuseum.nl/en/collection/RP-P-OB-1269",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Knight, Death and the Devil, by Albrecht Dürer, completed in the year of 1513.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_dull_gret_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_dull_gret_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_dull_gret_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_dull_gret_animated_640w.webp",
+    "title": "Dull Gret - Pieter Bruegel the Elder (AI Animated)",
+    "type": "video",
+    "date": "2026-12-17",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Pieter Bruegel the Elder",
+    "artist_dates": "1520s–1569",
+    "original_title": "Dull Gret",
+    "original_date": "1561–1563",
+    "museum": "Museum Mayer van den Bergh",
+    "credit_line": "Image: Wikimedia Commons, Dulle Griet, by Pieter Brueghel (I).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dulle_Griet,_by_Pieter_Brueghel_(I).jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Dull Gret, by Pieter Bruegel the Elder, completed in the year of 1561.",
+    "looping": false
   }
 ]

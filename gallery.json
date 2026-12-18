@@ -11885,5 +11885,96 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Dull Gret, by Pieter Bruegel the Elder, completed in the year of 1561.",
     "looping": false,
     "music_prompt": "Flemish Renaissance consort of crumhorns, sackbut and rattling tabor with a nervous hurdy-gurdy drone, restless and darkly playful under a burning sky. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/velazquez_apollo_forge_of_vulcan_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/velazquez_apollo_forge_of_vulcan_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/velazquez_apollo_forge_of_vulcan_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/velazquez_apollo_forge_of_vulcan_animated_640w.webp",
+    "title": "Apollo in the Forge of Vulcan - Diego Velázquez (AI Animated)",
+    "type": "video",
+    "date": "2026-12-18",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Diego Velázquez",
+    "artist_dates": "1599–1660",
+    "original_title": "Apollo in the Forge of Vulcan",
+    "original_date": "1630",
+    "museum": "Museo del Prado",
+    "credit_line": "Image: Wikimedia Commons, Diego Velázquez 013.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Diego_Vel%C3%A1zquez_013.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Apollo in the Forge of Vulcan, by Diego Velázquez, completed in the year of 1630.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/degas_bellelli_family_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/degas_bellelli_family_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/degas_bellelli_family_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/degas_bellelli_family_animated_640w.webp",
+    "title": "The Bellelli Family - Edgar Degas (AI Animated)",
+    "type": "video",
+    "date": "2026-12-18",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Edgar Degas",
+    "artist_dates": "1834–1917",
+    "original_title": "The Bellelli Family",
+    "original_date": "1858–1869",
+    "museum": "Musée d'Orsay",
+    "credit_line": "Image: Wikimedia Commons, Edgar Degas - The Bellelli Family - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_The_Bellelli_Family_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Bellelli Family, by Edgar Degas, completed in the year of 1858.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/repin_religious_procession_kursk_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/repin_religious_procession_kursk_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/repin_religious_procession_kursk_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/repin_religious_procession_kursk_animated_640w.webp",
+    "title": "Religious Procession in Kursk Province - Ilya Repin (AI Animated)",
+    "type": "video",
+    "date": "2026-12-18",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Ilya Repin",
+    "artist_dates": "1844–1930",
+    "original_title": "Religious Procession in Kursk Province",
+    "original_date": "1880–1883",
+    "museum": "Tretyakov Gallery",
+    "credit_line": "Image: Wikimedia Commons, Ilya Repin - Крестный ход в Курской губернии - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ilya_Repin_-_%D0%9A%D1%80%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D0%B9_%D1%85%D0%BE%D0%B4_%D0%B2_%D0%9A%D1%83%D1%80%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Religious Procession in Kursk Province, by Ilya Repin, completed in the year of 1880.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/fayum_funerary_portrait_young_girl_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/fayum_funerary_portrait_young_girl_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/fayum_funerary_portrait_young_girl_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/fayum_funerary_portrait_young_girl_animated_640w.webp",
+    "title": "Funerary Portrait of a Young Girl - Unknown artist (AI Animated)",
+    "type": "video",
+    "date": "2026-12-18",
+    "tags": [
+      "Egyptian"
+    ],
+    "source": "real_artwork",
+    "artist": "Unknown artist",
+    "original_title": "Funerary Portrait of a Young Girl",
+    "original_date": "c. 25–37 CE",
+    "museum": "Cleveland Museum of Art",
+    "credit_line": "John L. Severance Fund",
+    "source_url": "https://clevelandart.org/art/1971.137",
+    "license": "CC0",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Funerary Portrait of a Young Girl, by Unknown artist, completed in the year of 25 CE.",
+    "looping": false
   }
 ]

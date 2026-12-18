@@ -11907,7 +11907,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Diego_Vel%C3%A1zquez_013.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Apollo in the Forge of Vulcan, by Diego Velázquez, completed in the year of 1630.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Spanish Baroque chamber piece: baroque guitar, viola da gamba and harpsichord, warm and amber, a steady measured pulse like a hammer on an anvil. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/degas_bellelli_family_animated.mp4",
@@ -11930,7 +11931,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_The_Bellelli_Family_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Bellelli Family, by Edgar Degas, completed in the year of 1858.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Quiet Second Empire salon: solo piano with a muted cello, restrained, minor and tender, a still afternoon in a blue-papered drawing room. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/repin_religious_procession_kursk_animated.mp4",
@@ -11953,7 +11955,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Ilya_Repin_-_%D0%9A%D1%80%D0%B5%D1%81%D1%82%D0%BD%D1%8B%D0%B9_%D1%85%D0%BE%D0%B4_%D0%B2_%D0%9A%D1%83%D1%80%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Religious Procession in Kursk Province, by Ilya Repin, completed in the year of 1880.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Nineteenth-century Russian folk procession: balalaika, bayan accordion and low strings, an unhurried walking tread under a bright dusty summer sky, earnest and warm. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/fayum_funerary_portrait_young_girl_animated.mp4",
@@ -11975,6 +11978,7 @@
     "source_url": "https://clevelandart.org/art/1971.137",
     "license": "CC0",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Funerary Portrait of a Young Girl, by Unknown artist, completed in the year of 25 CE.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Ancient Mediterranean lament: solo aulos-like reed over a soft lyre and frame-drum pulse, warm and intimate, quietly reverent. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

@@ -11980,5 +11980,96 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Funerary Portrait of a Young Girl, by Unknown artist, completed in the year of 25 CE.",
     "looping": false,
     "music_prompt": "Ancient Mediterranean lament: solo aulos-like reed over a soft lyre and frame-drum pulse, warm and intimate, quietly reverent. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/simberg_wounded_angel_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/simberg_wounded_angel_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/simberg_wounded_angel_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/simberg_wounded_angel_animated_640w.webp",
+    "title": "The Wounded Angel - Hugo Simberg (AI Animated)",
+    "type": "video",
+    "date": "2026-12-19",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Hugo Simberg",
+    "artist_dates": "1873–1917",
+    "original_title": "The Wounded Angel",
+    "original_date": "1903",
+    "museum": "Finnish National Gallery",
+    "credit_line": "Image: Wikimedia Commons, The Wounded Angel - Hugo Simberg.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Wounded_Angel_-_Hugo_Simberg.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Wounded Angel, by Hugo Simberg, completed in the year of 1903.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/wilton_diptych_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/wilton_diptych_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/wilton_diptych_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/wilton_diptych_animated_640w.webp",
+    "title": "Wilton Diptych - Unknown artist (AI Animated)",
+    "type": "video",
+    "date": "2026-12-19",
+    "tags": [
+      "Medieval & Byzantine"
+    ],
+    "source": "real_artwork",
+    "artist": "Unknown artist",
+    "original_title": "Wilton Diptych",
+    "original_date": "c. 1395–1399",
+    "museum": "National Gallery",
+    "credit_line": "Image: Wikimedia Commons, Wilton Diptych.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wilton_Diptych.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Wilton Diptych, by Unknown artist, completed in the year of 1395.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_death_of_the_virgin_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_death_of_the_virgin_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_death_of_the_virgin_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_death_of_the_virgin_animated_640w.webp",
+    "title": "Death of the Virgin - Caravaggio (AI Animated)",
+    "type": "video",
+    "date": "2026-12-19",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Caravaggio",
+    "artist_dates": "1571–1610",
+    "original_title": "Death of the Virgin",
+    "original_date": "c. 1601–1606",
+    "museum": "Louvre Museum",
+    "credit_line": "Image: Wikimedia Commons, Death of the Virgin-Caravaggio (1606).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Death_of_the_Virgin-Caravaggio_(1606).jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Death of the Virgin, by Caravaggio, completed in the year of 1601.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/manet_spanish_singer_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/manet_spanish_singer_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/manet_spanish_singer_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/manet_spanish_singer_animated_640w.webp",
+    "title": "The Spanish Singer - Édouard Manet (AI Animated)",
+    "type": "video",
+    "date": "2026-12-19",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Édouard Manet",
+    "artist_dates": "1832–1883",
+    "original_title": "The Spanish Singer",
+    "original_date": "1860",
+    "museum": "The Metropolitan Museum of Art",
+    "credit_line": "Gift of William Church Osborn, 1949",
+    "source_url": "https://www.metmuseum.org/art/collection/search/436944",
+    "license": "CC0",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Spanish Singer, by Édouard Manet, completed in the year of 1860.",
+    "looping": false
   }
 ]

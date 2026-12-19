@@ -7,3 +7,111 @@
 #
 # Push to master and the next nightly run honours it. The catalog needn't be
 # rebuilt.
+
+# Added 2026-12-18: works the nightly kept reaching and skipping.
+
+# Nudity
+wd:Q29530      # Liberty Leading the People: bare-breasted Liberty
+wd:Q321303     # The Garden of Earthly Delights: nudes throughout
+wd:Q2270938    # Cézanne, The Large Bathers
+wd:Q2501284    # Renoir, Les Grandes Baigneuses
+wd:Q3877556    # Modigliani, Nu couché
+wd:Q334138     # Courbet, L'Origine du monde
+wd:Q500812     # Sleeping Venus
+wd:Q152509     # Manet, Luncheon on the Grass
+wd:Q2538580    # Matisse, Le bonheur de vivre
+wd:Q152867     # Goya, La maja desnuda
+wd:Q275349     # Rokeby Venus
+wd:Q548141     # Rousseau, The Dream
+wd:Q737062     # Manet, Olympia
+wd:Q1978815    # Ingres, Grande Odalisque
+wd:Q474024     # Caravaggio, Amor Vincit Omnia
+wd:Q1212861    # Cabanel, The Birth of Venus
+wd:Q1283024    # Bouguereau, The Birth of Venus
+wd:Q2293953    # Botticelli, Venus and Mars
+wd:Q2393412    # Tintoretto, Venus and Mars Surprised by Vulcan
+wd:Q835286     # David, Mars Being Disarmed by Venus
+wd:Q890678     # Gauguin, Where Do We Come From?
+wd:Q2294441    # Rembrandt, Danaë
+wd:Q1445107    # Klimt, Danaë
+wd:Q29053312   # Orazio Gentileschi, Danaë (Cleveland)
+wd:Q22329907   # Orazio Gentileschi, Danaë and the Shower of Gold (Getty)
+wd:Q326503     # Courbet, The Sleepers
+wd:Q2268524    # Rubens, The Three Graces
+wd:Q2360329    # Raphael, Three Graces
+wd:Q1215604    # Ingres, The Source
+wd:Q1430990    # Bronzino, Venus, Cupid, Folly and Time
+wd:Q2027662    # Ingres, The Turkish Bath
+wd:Q16950902   # Goodridge, Beauty Revealed
+wd:Q39013      # Courbet, The Woman in the Waves
+wd:Q542066     # Gabrielle d'Estrées et une de ses sœurs
+wd:Q2324643    # Klimt, Judith I
+wd:Q9295442    # Waterhouse, Hylas and the Nymphs
+wd:Q3080509    # Ingres, The Valpinçon Bather
+wd:Q700834     # Correggio, Jupiter and Io
+wd:Q5962062    # Bouguereau, Dawn
+wd:Q644936     # Rubens, The Rape of the Daughters of Leucippus
+wd:Q3224275    # Gérôme, The Slave Market
+wd:Q6543739    # Gérôme, Phryne before the Areopagus
+wd:Q17275221   # Gérôme, Truth Coming Out of Her Well
+wd:Q18756478   # Etty, Candaules
+wd:Q3088614    # Manet, La Nymphe surprise
+wd:Q8030760    # Courbet, Woman with a Parrot
+wd:Q1167178    # Courbet, The Painter's Studio: nude model at centre
+wd:Q1314013    # David, The Intervention of the Sabine Women
+wd:Q2354251    # Delacroix, The Barque of Dante
+wd:Q2665048    # Bouguereau, Dante and Virgil in Hell
+wd:Q734834     # Ghent Altarpiece: nude Adam and Eve panels
+wd:Q5967091    # Klimt, The Maiden
+wd:Q1652981    # Titian, Tarquin and Lucretia
+wd:Q2528177    # Titian, Diana and Actaeon
+wd:Q32496      # Rembrandt, Bathsheba at Her Bath
+wd:Q2274267    # Tintoretto, The Origin of the Milky Way
+wd:Q19697889   # Rops, Pornocrates
+wd:Q609572     # Gauguin, Manaò tupapaú
+wd:Q3299143    # Chabas, September Morn
+wd:Q1327676    # Leonardo, Madonna Litta: bare breast
+wd:Q1090837    # Seurat, Bathers at Asnières: Omni refused it (shirtless boys)
+
+# Graphic violence, gore or corpses
+wd:Q212616     # The Raft of the Medusa: corpses
+wd:Q1091086    # Goya, The Third of May 1808: execution
+wd:Q644856     # Bruegel, The Triumph of Death
+wd:Q636537     # David, The Death of Marat
+wd:Q2727560    # Caravaggio, The Beheading of Saint John the Baptist
+wd:Q1150997    # Goya, Saturn Devouring His Son
+wd:Q1133821    # Delacroix, Death of Sardanapalus
+wd:Q2290433    # Delacroix, The Massacre at Chios
+wd:Q661378     # Rembrandt, The Anatomy Lesson of Dr. Nicolaes Tulp: corpse
+wd:Q2721037    # Caravaggio, David with the Head of Goliath
+wd:Q4195595    # Repin, Ivan the Terrible and His Son Ivan: bloody wound
+wd:Q3716086    # Ribera, Women Gladiators
+wd:Q17319827   # Van Haarlem, The Massacre of the Innocents
+wd:Q1134250    # Bruegel, The Massacre of the Innocents
+
+# Omni refused it
+wd:Q1752990    # David, The Death of Socrates
+wd:Q1142058    # Leonardo, Benois Madonna
+wd:Q254923     # Raphael, The Alba Madonna
+wd:Q540488     # Courbet, A Burial at Ornans
+wd:Q276174     # Alma-Tadema, The Roses of Heliogabalus: refused twice
+wd:Q123935     # Velázquez, The Triumph of Bacchus
+wd:Q783215     # Leonardo, Saint John the Baptist
+
+# Omni morphs it into a different scene
+wd:Q1683743    # Munch, Vampire
+wd:Q1247110    # Bruegel, Landscape with the Fall of Icarus
+wd:Q3373691    # Avercamp, Winter Landscape with Ice Skaters
+
+# Unusable image
+wd:Q2324840    # Blake, The Ancient of Days: catalog image is a monochrome proof
+wd:Q6609268    # Matejko, Stańczyk: scan includes the gilt frame and a colour bar
+aic:61128      # Toulouse-Lautrec, At the Moulin Rouge: AIC IIIF returns 403
+aic:89503      # Hokusai, The Great Wave (AIC copy): IIIF 403 above 1686 px
+aic:49195      # Ghasi, Maharana Bhim Singh in Procession: no usable size downloads
+wd:Q706846     # Huang Gongwang, Dwelling in the Fuchun Mountains: 29:1 scroll
+wd:Q3205872    # Kuindzhi, Moonlit Night on the Dnieper: image is a different version
+cma:153664     # Kim Si, Snowscape with Figures: too dark, mount visible
+cma:135592     # Sesson, Dragon and Tiger: photo of two screens stacked
+cma:120240     # Hokusai, Fuji from Ushibori: browned print
+met:36029      # Water-moon Avalokiteshvara: dark, mount visible

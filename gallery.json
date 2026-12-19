@@ -12002,7 +12002,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:The_Wounded_Angel_-_Hugo_Simberg.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Wounded Angel, by Hugo Simberg, completed in the year of 1903.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Sparse solo piano and soft cello over a hushed string pad, Nordic early-spring stillness, slow walking pace, gentle and melancholy. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/wilton_diptych_animated.mp4",
@@ -12024,7 +12025,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Wilton_Diptych.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Wilton Diptych, by Unknown artist, completed in the year of 1395.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Medieval vielle, recorder and small lute with a soft drone, serene courtly devotion, luminous and calm, gentle modal melody. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_death_of_the_virgin_animated.mp4",
@@ -12047,7 +12049,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Death_of_the_Virgin-Caravaggio_(1606).jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Death of the Virgin, by Caravaggio, completed in the year of 1601.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Slow Baroque lament for viola da gamba, theorbo and quiet chamber organ, dark minor key, grave and tender mourning. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/manet_spanish_singer_animated.mp4",
@@ -12070,6 +12073,7 @@
     "source_url": "https://www.metmuseum.org/art/collection/search/436944",
     "license": "CC0",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Spanish Singer, by Édouard Manet, completed in the year of 1860.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Warm solo Spanish classical guitar, relaxed strummed rhythm and light fingerpicked melody, intimate tavern warmth, unhurried. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

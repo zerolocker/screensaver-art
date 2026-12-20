@@ -12075,5 +12075,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Spanish Singer, by Édouard Manet, completed in the year of 1860.",
     "looping": false,
     "music_prompt": "Warm solo Spanish classical guitar, relaxed strummed rhythm and light fingerpicked melody, intimate tavern warmth, unhurried. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_the_procuress_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_the_procuress_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_the_procuress_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_the_procuress_animated_640w.webp",
+    "title": "The Procuress - Johannes Vermeer (AI Animated)",
+    "type": "video",
+    "date": "2026-12-20",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Johannes Vermeer",
+    "artist_dates": "1632–1675",
+    "original_title": "The Procuress",
+    "original_date": "1656",
+    "museum": "Staatliche Kunstsammlungen Dresden",
+    "credit_line": "Image: Wikimedia Commons, Johannes Vermeer - The Procuress - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Procuress_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Procuress, by Johannes Vermeer, completed in the year of 1656.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/serov_girl_with_peaches_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/serov_girl_with_peaches_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/serov_girl_with_peaches_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/serov_girl_with_peaches_animated_640w.webp",
+    "title": "Girl with Peaches - Valentin Serov (AI Animated)",
+    "type": "video",
+    "date": "2026-12-20",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Valentin Serov",
+    "artist_dates": "1865–1911",
+    "original_title": "Girl with peaches",
+    "original_date": "1887",
+    "museum": "Tretyakov Gallery",
+    "credit_line": "Image: Wikimedia Commons, Valentin Serov - Девочка с персиками. Портрет В.С.Мамонтовой - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Valentin_Serov_-_%D0%94%D0%B5%D0%B2%D0%BE%D1%87%D0%BA%D0%B0_%D1%81_%D0%BF%D0%B5%D1%80%D1%81%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8._%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%92.%D0%A1.%D0%9C%D0%B0%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%D0%BE%D0%B9_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Girl with Peaches, by Valentin Serov, completed in the year of 1887.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/monet_woman_in_the_garden_sainte_adresse_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/monet_woman_in_the_garden_sainte_adresse_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/monet_woman_in_the_garden_sainte_adresse_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/monet_woman_in_the_garden_sainte_adresse_animated_640w.webp",
+    "title": "Woman in the Garden - Claude Monet (AI Animated)",
+    "type": "video",
+    "date": "2026-12-20",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Claude Monet",
+    "artist_dates": "1840–1926",
+    "original_title": "Woman in the Garden",
+    "original_date": "1867",
+    "museum": "Hermitage Museum",
+    "credit_line": "Image: Wikimedia Commons, Monet, Claude - Woman in the Garden. Sainte-Adresse.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Monet,_Claude_-_Woman_in_the_Garden._Sainte-Adresse.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Woman in the Garden, by Claude Monet, completed in the year of 1867.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/mondrian_the_red_tree_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/mondrian_the_red_tree_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/mondrian_the_red_tree_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/mondrian_the_red_tree_animated_640w.webp",
+    "title": "The Red Tree - Piet Mondrian (AI Animated)",
+    "type": "video",
+    "date": "2026-12-20",
+    "tags": [
+      "Modern"
+    ],
+    "source": "real_artwork",
+    "artist": "Piet Mondrian",
+    "artist_dates": "1872–1944",
+    "original_title": "The Red Tree",
+    "original_date": "1909",
+    "museum": "Kunstmuseum Den Haag",
+    "credit_line": "Image: Wikimedia Commons, Piet Mondrian, 1908-10, Evening; Red Tree (Avond; De rode boom), oil on canvas, 70 x 99 cm, Gemeentemuseum Den Haag.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Piet_Mondrian,_1908-10,_Evening;_Red_Tree_(Avond;_De_rode_boom),_oil_on_canvas,_70_x_99_cm,_Gemeentemuseum_Den_Haag.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Red Tree, by Piet Mondrian, completed in the year of 1909.",
+    "looping": false
   }
 ]

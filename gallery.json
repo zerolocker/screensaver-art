@@ -12097,7 +12097,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Procuress_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Procuress, by Johannes Vermeer, completed in the year of 1656.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Baroque Dutch tavern music: lute, viola da gamba and recorder, playful lilting dance in a minor key, warm candlelit intimacy. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/serov_girl_with_peaches_animated.mp4",
@@ -12120,7 +12121,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Valentin_Serov_-_%D0%94%D0%B5%D0%B2%D0%BE%D1%87%D0%BA%D0%B0_%D1%81_%D0%BF%D0%B5%D1%80%D1%81%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8._%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%92.%D0%A1.%D0%9C%D0%B0%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%B2%D0%BE%D0%B9_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Girl with Peaches, by Valentin Serov, completed in the year of 1887.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Gentle Russian romance for piano and violin, warm major key, sunlit morning dacha calm, lyrical unhurried melody with light pizzicato. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/monet_woman_in_the_garden_sainte_adresse_animated.mp4",
@@ -12143,7 +12145,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Monet,_Claude_-_Woman_in_the_Garden._Sainte-Adresse.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Woman in the Garden, by Claude Monet, completed in the year of 1867.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Airy French salon music for flute, harp and light strings, bright summer garden afternoon, gentle flowing arpeggios, sunny and serene. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/mondrian_the_red_tree_animated.mp4",
@@ -12166,6 +12169,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Piet_Mondrian,_1908-10,_Evening;_Red_Tree_(Avond;_De_rode_boom),_oil_on_canvas,_70_x_99_cm,_Gemeentemuseum_Den_Haag.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Red Tree, by Piet Mondrian, completed in the year of 1909.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Solo piano with soft sustained cello, Dutch early-modern twilight, slow open fifths and blue-hued harmonies, contemplative and still, a hint of tension in the chords. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

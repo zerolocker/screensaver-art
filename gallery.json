@@ -12171,5 +12171,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Red Tree, by Piet Mondrian, completed in the year of 1909.",
     "looping": false,
     "music_prompt": "Solo piano with soft sustained cello, Dutch early-modern twilight, slow open fifths and blue-hued harmonies, contemplative and still, a hint of tension in the chords. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/campin_merode_altarpiece_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/campin_merode_altarpiece_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/campin_merode_altarpiece_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/campin_merode_altarpiece_animated_640w.webp",
+    "title": "Annunciation Triptych (Merode Altarpiece) - Workshop of Robert Campin (AI Animated)",
+    "type": "video",
+    "date": "2026-12-21",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Workshop of Robert Campin",
+    "artist_dates": "c. 1375–1444",
+    "original_title": "Annunciation Triptych (Merode Altarpiece)",
+    "original_date": "ca. 1427–32",
+    "museum": "The Metropolitan Museum of Art",
+    "credit_line": "The Cloisters Collection, 1956",
+    "source_url": "https://www.metmuseum.org/art/collection/search/470304",
+    "license": "CC0",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Annunciation Triptych (Merode Altarpiece), by Robert Campin, completed in the year of 1427.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/friedrich_stages_of_life_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/friedrich_stages_of_life_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/friedrich_stages_of_life_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/friedrich_stages_of_life_animated_640w.webp",
+    "title": "The Stages of Life - Caspar David Friedrich (AI Animated)",
+    "type": "video",
+    "date": "2026-12-21",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Caspar David Friedrich",
+    "artist_dates": "1774–1840",
+    "original_title": "The Stages of Life",
+    "original_date": "c. 1834",
+    "museum": "Museum der bildenden Künste",
+    "credit_line": "Image: Wikimedia Commons, Caspar David Friedrich - Die Lebensstufen (ca. 1834).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Die_Lebensstufen_(ca._1834).jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Stages of Life, by Caspar David Friedrich, completed in the year of 1834.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/sargent_gassed_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/sargent_gassed_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/sargent_gassed_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/sargent_gassed_animated_640w.webp",
+    "title": "Gassed - John Singer Sargent (AI Animated)",
+    "type": "video",
+    "date": "2026-12-21",
+    "tags": [
+      "Modern"
+    ],
+    "source": "real_artwork",
+    "artist": "John Singer Sargent",
+    "artist_dates": "1856–1925",
+    "original_title": "Gassed",
+    "original_date": "1919",
+    "museum": "Imperial War Museum London",
+    "credit_line": "Image: Wikimedia Commons, John Singer Sargent - Gassed (1919).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:John_Singer_Sargent_-_Gassed_(1919).jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Gassed, by John Singer Sargent, completed in the year of 1919.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/courbet_young_ladies_beside_the_seine_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/courbet_young_ladies_beside_the_seine_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/courbet_young_ladies_beside_the_seine_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/courbet_young_ladies_beside_the_seine_animated_640w.webp",
+    "title": "Young Ladies Beside the Seine - Gustave Courbet (AI Animated)",
+    "type": "video",
+    "date": "2026-12-21",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Gustave Courbet",
+    "artist_dates": "1819–1877",
+    "original_title": "Young Ladies Beside the Seine",
+    "original_date": "1857",
+    "museum": "Musée des Beaux-Arts de la ville de Paris",
+    "credit_line": "Image: Wikimedia Commons, Gustave Courbet 027.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_027.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Young Ladies Beside the Seine, by Gustave Courbet, completed in the year of 1857.",
+    "looping": false
   }
 ]

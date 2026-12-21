@@ -12193,7 +12193,8 @@
     "source_url": "https://www.metmuseum.org/art/collection/search/470304",
     "license": "CC0",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Annunciation Triptych (Merode Altarpiece), by Robert Campin, completed in the year of 1427.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Serene fifteenth-century Flemish consort: recorders, lute and soft portative organ, devotional and intimate, a quiet domestic morning. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/friedrich_stages_of_life_animated.mp4",
@@ -12216,7 +12217,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Die_Lebensstufen_(ca._1834).jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Stages of Life, by Caspar David Friedrich, completed in the year of 1834.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Gentle Romantic-era piano and soft cello, slow and contemplative, warm golden evening calm by the sea, quiet harmonic swells like lapping tide. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/sargent_gassed_animated.mp4",
@@ -12239,7 +12241,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:John_Singer_Sargent_-_Gassed_(1919).jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Gassed, by John Singer Sargent, completed in the year of 1919.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Solemn, restrained string quartet in a minor key, slow sustained chords and a distant muted horn, dignified elegy for weary soldiers at dusk. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/courbet_young_ladies_beside_the_seine_animated.mp4",
@@ -12262,6 +12265,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Gustave_Courbet_027.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Young Ladies Beside the Seine, by Gustave Courbet, completed in the year of 1857.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Lazy summer afternoon by a French river: light acoustic guitar, solo clarinet and soft pizzicato strings, drowsy and warm, mid-nineteenth-century salon feel. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

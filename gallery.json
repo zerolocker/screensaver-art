@@ -12267,5 +12267,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Young Ladies Beside the Seine, by Gustave Courbet, completed in the year of 1857.",
     "looping": false,
     "music_prompt": "Lazy summer afternoon by a French river: light acoustic guitar, solo clarinet and soft pizzicato strings, drowsy and warm, mid-nineteenth-century salon feel. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/ingres_napoleon_imperial_throne_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/ingres_napoleon_imperial_throne_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/ingres_napoleon_imperial_throne_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/ingres_napoleon_imperial_throne_animated_640w.webp",
+    "title": "Napoleon I on his Imperial Throne - Jean-Auguste-Dominique Ingres (AI Animated)",
+    "type": "video",
+    "date": "2026-12-22",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Jean-Auguste-Dominique Ingres",
+    "artist_dates": "1780–1867",
+    "original_title": "Napoleon I on his Imperial Throne",
+    "original_date": "1806",
+    "museum": "Musée de l'Armée",
+    "credit_line": "Image: Wikimedia Commons, Ingres, Napoleon on his Imperial throne.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ingres,_Napoleon_on_his_Imperial_throne.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Napoleon I on his Imperial Throne, by Jean-Auguste-Dominique Ingres, completed in the year of 1806.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/renoir_dance_in_the_country_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/renoir_dance_in_the_country_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/renoir_dance_in_the_country_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/renoir_dance_in_the_country_animated_640w.webp",
+    "title": "Dance in the Country - Pierre-Auguste Renoir (AI Animated)",
+    "type": "video",
+    "date": "2026-12-22",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Pierre-Auguste Renoir",
+    "artist_dates": "1841–1919",
+    "original_title": "Dance in the Country",
+    "original_date": "1883",
+    "museum": "Musée d'Orsay",
+    "credit_line": "Image: Wikimedia Commons, Pierre Auguste Renoir - Country Dance - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pierre_Auguste_Renoir_-_Country_Dance_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Dance in the Country, by Pierre-Auguste Renoir, completed in the year of 1883.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_the_love_letter_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_the_love_letter_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_the_love_letter_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_the_love_letter_animated_640w.webp",
+    "title": "The Love Letter - Johannes Vermeer (AI Animated)",
+    "type": "video",
+    "date": "2026-12-22",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Johannes Vermeer",
+    "artist_dates": "1632–1675",
+    "original_title": "The Love Letter",
+    "original_date": "c. 1669 - c. 1670",
+    "museum": "Rijksmuseum",
+    "credit_line": "Purchased with the support of the Vereniging Rembrandt",
+    "source_url": "https://www.rijksmuseum.nl/en/collection/SK-A-1595",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Love Letter, by Johannes Vermeer, completed in the year of 1669.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/bosch_christ_carrying_the_cross_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/bosch_christ_carrying_the_cross_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/bosch_christ_carrying_the_cross_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/bosch_christ_carrying_the_cross_animated_640w.webp",
+    "title": "Christ Carrying the Cross - Hieronymus Bosch (AI Animated)",
+    "type": "video",
+    "date": "2026-12-22",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Hieronymus Bosch",
+    "artist_dates": "c. 1450–1516",
+    "original_title": "Christ Carrying the Cross",
+    "original_date": "c. 1515–1516",
+    "museum": "Museum of Fine Arts Ghent (MSK)",
+    "credit_line": "Image: Wikimedia Commons, Bosch - Christ Carrying the Cross, ca. 1510 - ca. 1516, Inv. 1902-H.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bosch_-_Christ_Carrying_the_Cross,_ca._1510_-_ca._1516,_Inv._1902-H.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Christ Carrying the Cross, by Hieronymus Bosch, completed in the year of 1515.",
+    "looping": false
   }
 ]

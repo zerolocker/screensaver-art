@@ -12289,7 +12289,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Ingres,_Napoleon_on_his_Imperial_throne.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Napoleon I on his Imperial Throne, by Jean-Auguste-Dominique Ingres, completed in the year of 1806.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Stately French Empire chamber music: string quartet with harpsichord and soft natural horn, dignified and ceremonial, slow processional pace, warm and polished. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/renoir_dance_in_the_country_animated.mp4",
@@ -12312,7 +12313,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Pierre_Auguste_Renoir_-_Country_Dance_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Dance in the Country, by Pierre-Auguste Renoir, completed in the year of 1883.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Light 1880s Parisian waltz for accordion, piano and pizzicato strings, warm and lilting, sunny open-air café afternoon. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_the_love_letter_animated.mp4",
@@ -12335,7 +12337,8 @@
     "source_url": "https://www.rijksmuseum.nl/en/collection/SK-A-1595",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Love Letter, by Johannes Vermeer, completed in the year of 1669.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Intimate Dutch Golden Age lute solo with soft viola da gamba, gentle and domestic, quiet candlelit interior, unhurried. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/bosch_christ_carrying_the_cross_animated.mp4",
@@ -12358,6 +12361,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Bosch_-_Christ_Carrying_the_Cross,_ca._1510_-_ca._1516,_Inv._1902-H.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Christ Carrying the Cross, by Hieronymus Bosch, completed in the year of 1515.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Somber early sixteenth-century Flemish consort: low recorders, viol and slow hand drum, modal and grave, dense and brooding but restrained. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

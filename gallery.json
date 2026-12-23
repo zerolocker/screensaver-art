@@ -12363,5 +12363,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Christ Carrying the Cross, by Hieronymus Bosch, completed in the year of 1515.",
     "looping": false,
     "music_prompt": "Somber early sixteenth-century Flemish consort: low recorders, viol and slow hand drum, modal and grave, dense and brooding but restrained. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/manet_boating_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/manet_boating_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/manet_boating_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/manet_boating_animated_640w.webp",
+    "title": "Boating - Édouard Manet (AI Animated)",
+    "type": "video",
+    "date": "2026-12-23",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Édouard Manet",
+    "artist_dates": "1832–1883",
+    "original_title": "Boating",
+    "original_date": "1874",
+    "museum": "The Metropolitan Museum of Art",
+    "credit_line": "H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929",
+    "source_url": "https://www.metmuseum.org/art/collection/search/436947",
+    "license": "CC0",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Boating, by Édouard Manet, completed in the year of 1874.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/whistler_symphony_in_white_no1_the_white_girl_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/whistler_symphony_in_white_no1_the_white_girl_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/whistler_symphony_in_white_no1_the_white_girl_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/whistler_symphony_in_white_no1_the_white_girl_animated_640w.webp",
+    "title": "Symphony in White, No. 1: The White Girl - James McNeill Whistler (AI Animated)",
+    "type": "video",
+    "date": "2026-12-23",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "James McNeill Whistler",
+    "artist_dates": "1834–1903",
+    "original_title": "Symphony in White, No. 1: The White Girl",
+    "original_date": "1861-1863, 1872",
+    "museum": "National Gallery of Art",
+    "credit_line": "Harris Whittemore Collection",
+    "source_url": "https://www.nga.gov/collection/art-object-page.12198.html",
+    "license": "CC0",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Symphony in White, No. 1: The White Girl, by James McNeill Whistler, completed in the year of 1861.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_the_gloomy_day_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_the_gloomy_day_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_the_gloomy_day_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_the_gloomy_day_animated_640w.webp",
+    "title": "The Gloomy Day - Pieter Bruegel the Elder (AI Animated)",
+    "type": "video",
+    "date": "2026-12-23",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Pieter Bruegel the Elder",
+    "artist_dates": "1520s–1569",
+    "original_title": "The Gloomy Day",
+    "original_date": "1565",
+    "museum": "Kunsthistorisches Museum",
+    "credit_line": "Image: Wikimedia Commons, The Gloomy Day (Bruegel).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Gloomy_Day_(Bruegel).jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Gloomy Day, by Pieter Bruegel the Elder, completed in the year of 1565.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/el_greco_disrobing_of_christ_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/el_greco_disrobing_of_christ_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/el_greco_disrobing_of_christ_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/el_greco_disrobing_of_christ_animated_640w.webp",
+    "title": "The Disrobing of Christ - El Greco (AI Animated)",
+    "type": "video",
+    "date": "2026-12-23",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "El Greco",
+    "artist_dates": "1541–1614",
+    "original_title": "The Disrobing of Christ",
+    "original_date": "1577–1579",
+    "museum": "Toledo Cathedral",
+    "credit_line": "Image: Wikimedia Commons, El Expolio del Greco Catedral de Toledo.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:El_Expolio_del_Greco_Catedral_de_Toledo.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Disrobing of Christ, by El Greco, completed in the year of 1577.",
+    "looping": false
   }
 ]

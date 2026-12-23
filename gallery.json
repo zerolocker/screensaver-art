@@ -12385,7 +12385,8 @@
     "source_url": "https://www.metmuseum.org/art/collection/search/436947",
     "license": "CC0",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Boating, by Édouard Manet, completed in the year of 1874.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Bright 1870s French café-concert lightness: lilting accordion, plucked guitar and soft flute over gently rocking waltz rhythm, sunlit summer afternoon on the river. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/whistler_symphony_in_white_no1_the_white_girl_animated.mp4",
@@ -12408,7 +12409,8 @@
     "source_url": "https://www.nga.gov/collection/art-object-page.12198.html",
     "license": "CC0",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Symphony in White, No. 1: The White Girl, by James McNeill Whistler, completed in the year of 1861.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Quiet Victorian chamber reverie: soft solo piano with muted violin and cello, pale, airy and still, a lingering dreamy hush in white. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_the_gloomy_day_animated.mp4",
@@ -12431,7 +12433,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:The_Gloomy_Day_(Bruegel).jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Gloomy Day, by Pieter Bruegel the Elder, completed in the year of 1565.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Somber Flemish Renaissance winter: low recorder consort, lute and hurdy-gurdy drone in a minor modal key, grey wind-blown dusk over a village and stormy river. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/el_greco_disrobing_of_christ_animated.mp4",
@@ -12454,6 +12457,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:El_Expolio_del_Greco_Catedral_de_Toledo.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Disrobing of Christ, by El Greco, completed in the year of 1577.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Solemn Spanish Renaissance sacred music: slow vihuela and viol consort with low organ drone, grave and devotional, deep red candlelit cathedral mood. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

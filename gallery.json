@@ -12459,5 +12459,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Disrobing of Christ, by El Greco, completed in the year of 1577.",
     "looping": false,
     "music_prompt": "Solemn Spanish Renaissance sacred music: slow vihuela and viol consort with low organ drone, grave and devotional, deep red candlelit cathedral mood. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/hokusai_lumber_yard_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/hokusai_lumber_yard_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/hokusai_lumber_yard_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/hokusai_lumber_yard_animated_640w.webp",
+    "title": "Lumber Yard at Tatekawa in Honjo - Katsushika Hokusai (AI Animated)",
+    "type": "video",
+    "date": "2026-12-24",
+    "tags": [
+      "Japanese"
+    ],
+    "source": "real_artwork",
+    "artist": "Katsushika Hokusai",
+    "artist_dates": "1760–1849",
+    "original_title": "Lumber Yard",
+    "original_date": "c. 1830–32",
+    "museum": "Cleveland Museum of Art",
+    "credit_line": "Gift of Mr. and Mrs. J. H. Wade",
+    "source_url": "https://clevelandart.org/art/1916.1166",
+    "license": "CC0",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Lumber Yard at Tatekawa in Honjo, by Katsushika Hokusai, completed in the year of 1830.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/millais_christ_in_the_house_of_his_parents_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/millais_christ_in_the_house_of_his_parents_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/millais_christ_in_the_house_of_his_parents_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/millais_christ_in_the_house_of_his_parents_animated_640w.webp",
+    "title": "Christ in the House of His Parents - John Everett Millais (AI Animated)",
+    "type": "video",
+    "date": "2026-12-24",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "John Everett Millais",
+    "artist_dates": "1829–1896",
+    "original_title": "Christ in the House of His Parents",
+    "original_date": "1849",
+    "museum": "Tate Britain",
+    "credit_line": "Image: Wikimedia Commons, John Everett Millais - Christ in the House of His Parents (`The Carpenter's Shop') - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Christ_in_the_House_of_His_Parents_(%60The_Carpenter%27s_Shop%27)_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Christ in the House of His Parents, by John Everett Millais, completed in the year of 1849.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/burne_jones_beguiling_of_merlin_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/burne_jones_beguiling_of_merlin_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/burne_jones_beguiling_of_merlin_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/burne_jones_beguiling_of_merlin_animated_640w.webp",
+    "title": "The Beguiling of Merlin - Edward Burne-Jones (AI Animated)",
+    "type": "video",
+    "date": "2026-12-24",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Edward Burne-Jones",
+    "artist_dates": "1833–1898",
+    "original_title": "The Beguiling of Merlin",
+    "original_date": "1872",
+    "museum": "Lady Lever Art Gallery",
+    "credit_line": "Image: Wikimedia Commons, Beguiling of Merlin.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Beguiling_of_Merlin.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Beguiling of Merlin, by Edward Burne-Jones, completed in the year of 1872.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_christ_in_the_house_of_martha_and_mary_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_christ_in_the_house_of_martha_and_mary_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_christ_in_the_house_of_martha_and_mary_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_christ_in_the_house_of_martha_and_mary_animated_640w.webp",
+    "title": "Christ in the House of Martha and Mary - Johannes Vermeer (AI Animated)",
+    "type": "video",
+    "date": "2026-12-24",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Johannes Vermeer",
+    "artist_dates": "1632–1675",
+    "original_title": "Christ in the House of Martha and Mary",
+    "original_date": "c. 1654–1655",
+    "museum": "Scottish National Gallery",
+    "credit_line": "Image: Wikimedia Commons, Johannes (Jan) Vermeer - Christ in the House of Martha and Mary - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_(Jan)_Vermeer_-_Christ_in_the_House_of_Martha_and_Mary_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Christ in the House of Martha and Mary, by Johannes Vermeer, completed in the year of 1654.",
+    "looping": false
   }
 ]

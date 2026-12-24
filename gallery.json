@@ -12481,7 +12481,8 @@
     "source_url": "https://clevelandart.org/art/1916.1166",
     "license": "CC0",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Lumber Yard at Tatekawa in Honjo, by Katsushika Hokusai, completed in the year of 1830.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Lively Edo-period working day by the river: shamisen, shakuhachi and light taiko taps, bright and unhurried with a steady woodworking pulse. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/millais_christ_in_the_house_of_his_parents_animated.mp4",
@@ -12504,7 +12505,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Christ_in_the_House_of_His_Parents_(%60The_Carpenter%27s_Shop%27)_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Christ in the House of His Parents, by John Everett Millais, completed in the year of 1849.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Tender pastoral English chamber piece for a carpenter's workshop: solo cello, oboe and soft organ pad, earnest and warm, quietly devotional. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/burne_jones_beguiling_of_merlin_animated.mp4",
@@ -12527,7 +12529,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Beguiling_of_Merlin.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Beguiling of Merlin, by Edward Burne-Jones, completed in the year of 1872.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Enchanted Victorian romance in a blossoming hawthorn grove: harp arpeggios, muted strings and a low clarinet, dreamy, slightly uneasy and hushed. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_christ_in_the_house_of_martha_and_mary_animated.mp4",
@@ -12550,6 +12553,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Johannes_(Jan)_Vermeer_-_Christ_in_the_House_of_Martha_and_Mary_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Christ in the House of Martha and Mary, by Johannes Vermeer, completed in the year of 1654.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Warm baroque chamber music for a candlelit Dutch interior: solo viola da gamba, theorbo and soft harpsichord, gentle and contemplative, intimate. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

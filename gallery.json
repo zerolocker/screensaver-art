@@ -12555,5 +12555,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Christ in the House of Martha and Mary, by Johannes Vermeer, completed in the year of 1654.",
     "looping": false,
     "music_prompt": "Warm baroque chamber music for a candlelit Dutch interior: solo viola da gamba, theorbo and soft harpsichord, gentle and contemplative, intimate. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_prisoners_exercising_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_prisoners_exercising_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_prisoners_exercising_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/van_gogh_prisoners_exercising_animated_640w.webp",
+    "title": "Prisoners Exercising - Vincent van Gogh (AI Animated)",
+    "type": "video",
+    "date": "2026-12-25",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Vincent van Gogh",
+    "artist_dates": "1853–1890",
+    "original_title": "Prisoners Exercising",
+    "original_date": "1890",
+    "museum": "Pushkin Museum of Fine Arts",
+    "credit_line": "Image: Wikimedia Commons, Vincent van Gogh - The Prison Courtyard (1890).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Prison_Courtyard_(1890).jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Prisoners Exercising, by Vincent van Gogh, completed in the year of 1890.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/courbet_the_wheat_sifters_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/courbet_the_wheat_sifters_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/courbet_the_wheat_sifters_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/courbet_the_wheat_sifters_animated_640w.webp",
+    "title": "The Wheat Sifters - Gustave Courbet (AI Animated)",
+    "type": "video",
+    "date": "2026-12-25",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Gustave Courbet",
+    "artist_dates": "1819–1877",
+    "original_title": "The Wheat Sifters",
+    "original_date": "1854–1855",
+    "museum": "Nantes Museum of Arts",
+    "credit_line": "Image: Wikimedia Commons, NantesMACourbet.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:NantesMACourbet.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Wheat Sifters, by Gustave Courbet, completed in the year of 1854.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/ribera_jacobs_dream_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/ribera_jacobs_dream_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/ribera_jacobs_dream_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/ribera_jacobs_dream_animated_640w.webp",
+    "title": "Jacob's Dream - Jusepe de Ribera (AI Animated)",
+    "type": "video",
+    "date": "2026-12-25",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Jusepe de Ribera",
+    "artist_dates": "1591–1656",
+    "original_title": "Jacob’s Dream",
+    "original_date": "1639",
+    "museum": "Museo del Prado",
+    "credit_line": "Image: Wikimedia Commons, El sueño de Jacob, by José de Ribera, from Prado in Google Earth.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:El_sue%C3%B1o_de_Jacob,_by_Jos%C3%A9_de_Ribera,_from_Prado_in_Google_Earth.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Jacob's Dream, by Jusepe de Ribera, completed in the year of 1639.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/durer_self_portrait_1498_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/durer_self_portrait_1498_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/durer_self_portrait_1498_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/durer_self_portrait_1498_animated_640w.webp",
+    "title": "Self-Portrait - Albrecht Dürer (AI Animated)",
+    "type": "video",
+    "date": "2026-12-25",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Albrecht Dürer",
+    "artist_dates": "1471–1528",
+    "original_title": "Self-Portrait",
+    "original_date": "1498",
+    "museum": "Museo del Prado",
+    "credit_line": "Image: Wikimedia Commons, Selbstporträt, by Albrecht Dürer, from Prado in Google Earth.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Selbstportr%C3%A4t,_by_Albrecht_D%C3%BCrer,_from_Prado_in_Google_Earth.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Self-Portrait, by Albrecht Dürer, completed in the year of 1498.",
+    "looping": false
   }
 ]

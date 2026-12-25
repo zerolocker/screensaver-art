@@ -12577,7 +12577,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Prison_Courtyard_(1890).jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Prisoners Exercising, by Vincent van Gogh, completed in the year of 1890.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Hushed late-Romantic string quartet in a minor key, slow walking pizzicato cello, muted viola, a sense of circling steps in a cold stone courtyard, restrained and melancholy. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/courbet_the_wheat_sifters_animated.mp4",
@@ -12600,7 +12601,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:NantesMACourbet.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Wheat Sifters, by Gustave Courbet, completed in the year of 1854.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Gentle 19th-century French rustic chamber piece, warm oboe and acoustic guitar over soft strings, light rhythmic lilt like a sieve swaying, homely afternoon calm. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/ribera_jacobs_dream_animated.mp4",
@@ -12623,7 +12625,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:El_sue%C3%B1o_de_Jacob,_by_Jos%C3%A9_de_Ribera,_from_Prado_in_Google_Earth.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Jacob's Dream, by Jusepe de Ribera, completed in the year of 1639.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Spanish Baroque sacred calm: soft chamber organ, theorbo and sustained viola da gamba, a slow luminous harmony like heavenly light breaking through dusk clouds over a sleeper. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/durer_self_portrait_1498_animated.mp4",
@@ -12646,6 +12649,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Selbstportr%C3%A4t,_by_Albrecht_D%C3%BCrer,_from_Prado_in_Google_Earth.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Self-Portrait, by Albrecht Dürer, completed in the year of 1498.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Quiet German Renaissance consort: lute, recorder and viol in a calm, dignified modal melody, warm and contemplative, like a still portrait in soft window light. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

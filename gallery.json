@@ -12651,5 +12651,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Self-Portrait, by Albrecht Dürer, completed in the year of 1498.",
     "looping": false,
     "music_prompt": "Quiet German Renaissance consort: lute, recorder and viol in a calm, dignified modal melody, warm and contemplative, like a still portrait in soft window light. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/renoir_lise_with_a_parasol_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/renoir_lise_with_a_parasol_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/renoir_lise_with_a_parasol_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/renoir_lise_with_a_parasol_animated_640w.webp",
+    "title": "Lise with a Parasol - Pierre-Auguste Renoir (AI Animated)",
+    "type": "video",
+    "date": "2026-12-26",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Pierre-Auguste Renoir",
+    "artist_dates": "1841–1919",
+    "original_title": "Lise with a Parasol",
+    "original_date": "1867",
+    "museum": "Museum Folkwang",
+    "credit_line": "Image: Wikimedia Commons, Pierre-Auguste Renoir - Lise with a Parasol.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Lise_with_a_Parasol.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Lise with a Parasol, by Pierre-Auguste Renoir, completed in the year of 1867.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/kramskoi_christ_in_the_wilderness_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/kramskoi_christ_in_the_wilderness_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/kramskoi_christ_in_the_wilderness_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/kramskoi_christ_in_the_wilderness_animated_640w.webp",
+    "title": "Christ in the Wilderness - Ivan Kramskoi (AI Animated)",
+    "type": "video",
+    "date": "2026-12-26",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Ivan Kramskoi",
+    "artist_dates": "1837–1887",
+    "original_title": "Christ in the Wilderness",
+    "original_date": "1872",
+    "museum": "Tretyakov Gallery",
+    "credit_line": "Image: Wikimedia Commons, Ivan Kramskoy - Христос в пустыне - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Kramskoy_-_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE%D1%81_%D0%B2_%D0%BF%D1%83%D1%81%D1%82%D1%8B%D0%BD%D0%B5_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Christ in the Wilderness, by Ivan Kramskoi, completed in the year of 1872.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_study_of_a_young_woman_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_study_of_a_young_woman_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_study_of_a_young_woman_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_study_of_a_young_woman_animated_640w.webp",
+    "title": "Study of a Young Woman - Johannes Vermeer (AI Animated)",
+    "type": "video",
+    "date": "2026-12-26",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Johannes Vermeer",
+    "artist_dates": "1632–1675",
+    "original_title": "Study of a Young Woman",
+    "original_date": "ca. 1665–67",
+    "museum": "The Metropolitan Museum of Art",
+    "credit_line": "Gift of Mr. and Mrs. Charles Wrightsman, in memory of Theodore Rousseau Jr., 1979",
+    "source_url": "https://www.metmuseum.org/art/collection/search/437879",
+    "license": "CC0",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Study of a Young Woman, by Johannes Vermeer, completed in the year of 1665.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_penitent_magdalene_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_penitent_magdalene_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_penitent_magdalene_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_penitent_magdalene_animated_640w.webp",
+    "title": "Penitent Magdalene - Caravaggio (AI Animated)",
+    "type": "video",
+    "date": "2026-12-26",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Caravaggio",
+    "artist_dates": "1571–1610",
+    "original_title": "Penitent Magdalene",
+    "original_date": "c. 1594–1595",
+    "museum": "Galleria Doria Pamphilj",
+    "credit_line": "Image: Wikimedia Commons, Penitent Magdalene-Caravaggio (1594-6).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Penitent_Magdalene-Caravaggio_(1594-6).jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Penitent Magdalene, by Caravaggio, completed in the year of 1594.",
+    "looping": false
   }
 ]

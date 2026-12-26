@@ -12673,7 +12673,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Lise_with_a_Parasol.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Lise with a Parasol, by Pierre-Auguste Renoir, completed in the year of 1867.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Light 1860s French salon music: gentle solo piano with soft flute, sunlit and airy, a summer stroll through dappled woodland shade. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/kramskoi_christ_in_the_wilderness_animated.mp4",
@@ -12696,7 +12697,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Ivan_Kramskoy_-_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE%D1%81_%D0%B2_%D0%BF%D1%83%D1%81%D1%82%D1%8B%D0%BD%D0%B5_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Christ in the Wilderness, by Ivan Kramskoi, completed in the year of 1872.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Sparse Russian choral-inspired string drones and low solo cello, solemn and meditative, cold dawn over a stony desert, vast and still. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_study_of_a_young_woman_animated.mp4",
@@ -12719,7 +12721,8 @@
     "source_url": "https://www.metmuseum.org/art/collection/search/437879",
     "license": "CC0",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Study of a Young Woman, by Johannes Vermeer, completed in the year of 1665.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Intimate Dutch Golden Age chamber music: solo viola da gamba and soft harpsichord, tender and quietly curious, warm candlelit intimacy. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_penitent_magdalene_animated.mp4",
@@ -12742,6 +12745,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Penitent_Magdalene-Caravaggio_(1594-6).jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Penitent Magdalene, by Caravaggio, completed in the year of 1594.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Early Italian Baroque lament: solo lute and a quiet viol consort in a minor key, contemplative and tender, dim warm interior stillness. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

@@ -12769,7 +12769,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:William-Adolphe_Bouguereau_-_The_Little_Shepherdess_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Shepherdess, by William-Adolphe Bouguereau, completed in the year of 1889.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Pastoral French countryside air: gentle solo oboe over soft harp and warm strings, unhurried major-key melody, open morning light and calm hills. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/delaroche_execution_of_lady_jane_grey_animated.mp4",
@@ -12792,7 +12793,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:The_Execution_of_Lady_Jane_Grey_by_Paul_Delaroche.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Execution of Lady Jane Grey, by Paul Delaroche, completed in the year of 1833.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Solemn Tudor-era consort of viols and a low lute, slow minor-key pavane, hushed and grave, candlelit stone-chamber stillness. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/van_eyck_madonna_in_the_church_animated.mp4",
@@ -12815,7 +12817,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_013.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Madonna in the Church, by Jan van Eyck, completed in the year of 1437.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Serene Flemish Renaissance chamber organ and recorder consort, slow luminous polyphony, cathedral light and reverent stillness, gentle and warm. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/el_greco_nobleman_hand_on_chest_animated.mp4",
@@ -12838,6 +12841,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:El_caballero_de_la_mano_en_el_pecho,_by_El_Greco,_from_Prado_in_Google_Earth.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Nobleman with his Hand on his Chest, by El Greco, completed in the year of 1580.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Spanish Renaissance vihuela with a quiet viola da gamba, dignified and introspective, sparse modal melody, dark velvet court atmosphere. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

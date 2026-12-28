@@ -12843,5 +12843,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Nobleman with his Hand on his Chest, by El Greco, completed in the year of 1580.",
     "looping": false,
     "music_prompt": "Spanish Renaissance vihuela with a quiet viola da gamba, dignified and introspective, sparse modal melody, dark velvet court atmosphere. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_girl_with_the_red_hat_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_girl_with_the_red_hat_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_girl_with_the_red_hat_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_girl_with_the_red_hat_animated_640w.webp",
+    "title": "Girl with the Red Hat - Johannes Vermeer (AI Animated)",
+    "type": "video",
+    "date": "2026-12-28",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Johannes Vermeer",
+    "artist_dates": "1632–1675",
+    "original_title": "Girl with the Red Hat",
+    "original_date": "c. 1669",
+    "museum": "National Gallery of Art",
+    "credit_line": "Andrew W. Mellon Collection",
+    "source_url": "https://www.nga.gov/collection/art-object-page.60.html",
+    "license": "CC0",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Girl with the Red Hat, by Johannes Vermeer, completed in the year of 1669.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/memling_the_annunciation_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/memling_the_annunciation_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/memling_the_annunciation_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/memling_the_annunciation_animated_640w.webp",
+    "title": "The Annunciation - Hans Memling (AI Animated)",
+    "type": "video",
+    "date": "2026-12-28",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Hans Memling",
+    "artist_dates": "active by 1465, died 1494",
+    "original_title": "The Annunciation",
+    "original_date": "1480–89",
+    "museum": "The Metropolitan Museum of Art",
+    "credit_line": "Robert Lehman Collection, 1975",
+    "source_url": "https://www.metmuseum.org/art/collection/search/459055",
+    "license": "CC0",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Annunciation, by Hans Memling, completed in the year of 1480.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/renoir_dance_at_bougival_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/renoir_dance_at_bougival_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/renoir_dance_at_bougival_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/renoir_dance_at_bougival_animated_640w.webp",
+    "title": "Dance at Bougival - Pierre-Auguste Renoir (AI Animated)",
+    "type": "video",
+    "date": "2026-12-28",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Pierre-Auguste Renoir",
+    "artist_dates": "1841–1919",
+    "original_title": "Dance at Bougival",
+    "original_date": "1883",
+    "museum": "Museum of Fine Arts Boston",
+    "credit_line": "Image: Wikimedia Commons, Dance-At-Bougival.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dance-At-Bougival.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Dance at Bougival, by Pierre-Auguste Renoir, completed in the year of 1883.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/manet_berthe_morisot_bouquet_of_violets_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/manet_berthe_morisot_bouquet_of_violets_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/manet_berthe_morisot_bouquet_of_violets_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/manet_berthe_morisot_bouquet_of_violets_animated_640w.webp",
+    "title": "Berthe Morisot with a Bouquet of Violets - Édouard Manet (AI Animated)",
+    "type": "video",
+    "date": "2026-12-28",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Édouard Manet",
+    "artist_dates": "1832–1883",
+    "original_title": "Berthe Morisot with a Bouquet of Violets",
+    "original_date": "1872",
+    "museum": "Musée d'Orsay",
+    "credit_line": "Image: Wikimedia Commons, Edouard Manet - Berthe Morisot With a Bouquet of Violets - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Berthe_Morisot_With_a_Bouquet_of_Violets_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Berthe Morisot with a Bouquet of Violets, by Édouard Manet, completed in the year of 1872.",
+    "looping": false
   }
 ]

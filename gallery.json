@@ -12865,7 +12865,8 @@
     "source_url": "https://www.nga.gov/collection/art-object-page.60.html",
     "license": "CC0",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Girl with the Red Hat, by Johannes Vermeer, completed in the year of 1669.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Intimate Dutch Golden Age chamber piece: solo viola da gamba and gentle lute, warm, hushed and contemplative, like quiet light in a small room. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/memling_the_annunciation_animated.mp4",
@@ -12888,7 +12889,8 @@
     "source_url": "https://www.metmuseum.org/art/collection/search/459055",
     "license": "CC0",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Annunciation, by Hans Memling, completed in the year of 1480.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Serene late-medieval Flemish devotion: soft recorders, portative organ drones and a plucked psaltery, luminous, still and reverent. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/renoir_dance_at_bougival_animated.mp4",
@@ -12911,7 +12913,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Dance-At-Bougival.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Dance at Bougival, by Pierre-Auguste Renoir, completed in the year of 1883.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Lilting 1880s French café waltz in three-four: accordion, light pizzicato strings and a soft clarinet, sunny and buoyant open-air dance. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/manet_berthe_morisot_bouquet_of_violets_animated.mp4",
@@ -12934,6 +12937,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_-_Berthe_Morisot_With_a_Bouquet_of_Violets_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Berthe Morisot with a Bouquet of Violets, by Édouard Manet, completed in the year of 1872.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Reflective Parisian salon piano, 1870s, unhurried and tender, sparse left hand with a soft cello line, muted and intimate in dark tones. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

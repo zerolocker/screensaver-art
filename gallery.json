@@ -12961,7 +12961,8 @@
     "source_url": "https://www.nga.gov/collection/art-object-page.46626.html",
     "license": "CC0",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled La Mousmé, by Vincent van Gogh, completed in the year of 1888.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Gentle Provençal café-concert feel: solo accordion and nylon-string guitar in a warm, unhurried waltz, soft pizzicato cello underneath, sunny and tender. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/constable_salisbury_cathedral_bishops_grounds_animated.mp4",
@@ -12984,7 +12985,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:John_Constable_-_Salisbury_Cathedral_from_the_Bishop%27s_Grounds.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Salisbury Cathedral from the Bishop's Grounds, by John Constable, completed in the year of 1823.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "English pastoral: string quartet and solo oboe in a calm, airy melody, soft harp arpeggios, a breezy summer afternoon by a cathedral meadow. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_procession_to_calvary_animated.mp4",
@@ -13007,7 +13009,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_d._%C3%84._007b.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Procession to Calvary, by Pieter Bruegel the Elder, completed in the year of 1564.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Flemish Renaissance consort: recorders, lute and a low sackbut over a slow processional drum, solemn yet earthy, modal and restrained. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/bosch_the_wayfarer_animated.mp4",
@@ -13030,6 +13033,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Jheronimus_Bosch_-_The_Pedlar_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Wayfarer, by Hieronymus Bosch, completed in the year of 1500.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Medieval wanderer's tune: hurdy-gurdy drone, simple wooden flute and a softly plucked lute, rustic and wistful, slow walking pace. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

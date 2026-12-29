@@ -12939,5 +12939,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Berthe Morisot with a Bouquet of Violets, by Édouard Manet, completed in the year of 1872.",
     "looping": false,
     "music_prompt": "Reflective Parisian salon piano, 1870s, unhurried and tender, sparse left hand with a soft cello line, muted and intimate in dark tones. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/vangogh_la_mousme_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/vangogh_la_mousme_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/vangogh_la_mousme_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/vangogh_la_mousme_animated_640w.webp",
+    "title": "La Mousmé - Vincent van Gogh (AI Animated)",
+    "type": "video",
+    "date": "2026-12-29",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Vincent van Gogh",
+    "artist_dates": "1853–1890",
+    "original_title": "La Mousmé",
+    "original_date": "1888",
+    "museum": "National Gallery of Art",
+    "credit_line": "Chester Dale Collection",
+    "source_url": "https://www.nga.gov/collection/art-object-page.46626.html",
+    "license": "CC0",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled La Mousmé, by Vincent van Gogh, completed in the year of 1888.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/constable_salisbury_cathedral_bishops_grounds_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/constable_salisbury_cathedral_bishops_grounds_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/constable_salisbury_cathedral_bishops_grounds_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/constable_salisbury_cathedral_bishops_grounds_animated_640w.webp",
+    "title": "Salisbury Cathedral from the Bishop's Grounds - John Constable (AI Animated)",
+    "type": "video",
+    "date": "2026-12-29",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "John Constable",
+    "artist_dates": "1776–1837",
+    "original_title": "Salisbury Cathedral from the Bishop's Grounds",
+    "original_date": "1823",
+    "museum": "Victoria and Albert Museum",
+    "credit_line": "Image: Wikimedia Commons, John Constable - Salisbury Cathedral from the Bishop's Grounds.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:John_Constable_-_Salisbury_Cathedral_from_the_Bishop%27s_Grounds.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Salisbury Cathedral from the Bishop's Grounds, by John Constable, completed in the year of 1823.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_procession_to_calvary_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_procession_to_calvary_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_procession_to_calvary_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_procession_to_calvary_animated_640w.webp",
+    "title": "The Procession to Calvary - Pieter Bruegel the Elder (AI Animated)",
+    "type": "video",
+    "date": "2026-12-29",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Pieter Bruegel the Elder",
+    "artist_dates": "1520s–1569",
+    "original_title": "The Procession to Calvary",
+    "original_date": "1564",
+    "museum": "Kunsthistorisches Museum",
+    "credit_line": "Image: Wikimedia Commons, Pieter Bruegel d. Ä. 007b.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_d._%C3%84._007b.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Procession to Calvary, by Pieter Bruegel the Elder, completed in the year of 1564.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/bosch_the_wayfarer_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/bosch_the_wayfarer_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/bosch_the_wayfarer_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/bosch_the_wayfarer_animated_640w.webp",
+    "title": "The Wayfarer - Hieronymus Bosch (AI Animated)",
+    "type": "video",
+    "date": "2026-12-29",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Hieronymus Bosch",
+    "artist_dates": "c. 1450–1516",
+    "original_title": "The Wayfarer",
+    "original_date": "c. 1500",
+    "museum": "Museum Boijmans Van Beuningen",
+    "credit_line": "Image: Wikimedia Commons, Jheronimus Bosch - The Pedlar - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jheronimus_Bosch_-_The_Pedlar_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Wayfarer, by Hieronymus Bosch, completed in the year of 1500.",
+    "looping": false
   }
 ]

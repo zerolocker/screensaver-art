@@ -13057,7 +13057,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_(1819),_by_John_Trumbull.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Declaration of Independence, by John Trumbull, completed in the year of 1817.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Stately chamber music of the early American republic: string quartet, harpsichord continuo and a soft wooden flute, dignified and measured in a warm major key. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_a_maid_asleep_animated.mp4",
@@ -13080,7 +13081,8 @@
     "source_url": "https://www.metmuseum.org/art/collection/search/437878",
     "license": "CC0",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled A Maid Asleep, by Johannes Vermeer, completed in the year of 1656.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Soft Dutch Golden Age baroque: solo viola da gamba and a hushed harpsichord, slow and drowsy, warm candlelit minor key. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/sargent_daughters_of_edward_darley_boit_animated.mp4",
@@ -13103,7 +13105,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:John_Singer_Sargent_001.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Daughters of Edward Darley Boit, by John Singer Sargent, completed in the year of 1882.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Quiet late-nineteenth-century salon piano with a muted cello, tender and slightly mysterious, unhurried, a dim parlour full of childhood stillness. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/durer_feast_of_the_rosary_animated.mp4",
@@ -13126,6 +13129,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Das_Rosenkranzfest_(1506).jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Feast of the Rosary, by Albrecht Dürer, completed in the year of 1506.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Bright Renaissance consort: lute, recorders, viola da gamba and gentle tambourine, festive and radiant like a sunlit Venetian celebration. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

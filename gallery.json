@@ -13035,5 +13035,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Wayfarer, by Hieronymus Bosch, completed in the year of 1500.",
     "looping": false,
     "music_prompt": "Medieval wanderer's tune: hurdy-gurdy drone, simple wooden flute and a softly plucked lute, rustic and wistful, slow walking pace. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/trumbull_declaration_of_independence_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/trumbull_declaration_of_independence_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/trumbull_declaration_of_independence_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/trumbull_declaration_of_independence_animated_640w.webp",
+    "title": "Declaration of Independence - John Trumbull (AI Animated)",
+    "type": "video",
+    "date": "2026-12-31",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "John Trumbull",
+    "artist_dates": "1756–1843",
+    "original_title": "Declaration of Independence",
+    "original_date": "1817–1818",
+    "museum": "United States Capitol",
+    "credit_line": "Image: Wikimedia Commons, Declaration of Independence (1819), by John Trumbull.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Declaration_of_Independence_(1819),_by_John_Trumbull.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Declaration of Independence, by John Trumbull, completed in the year of 1817.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_a_maid_asleep_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_a_maid_asleep_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_a_maid_asleep_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_a_maid_asleep_animated_640w.webp",
+    "title": "A Maid Asleep - Johannes Vermeer (AI Animated)",
+    "type": "video",
+    "date": "2026-12-31",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Johannes Vermeer",
+    "artist_dates": "1632–1675",
+    "original_title": "A Maid Asleep",
+    "original_date": "ca. 1656–57",
+    "museum": "The Metropolitan Museum of Art",
+    "credit_line": "Bequest of Benjamin Altman, 1913",
+    "source_url": "https://www.metmuseum.org/art/collection/search/437878",
+    "license": "CC0",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled A Maid Asleep, by Johannes Vermeer, completed in the year of 1656.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/sargent_daughters_of_edward_darley_boit_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/sargent_daughters_of_edward_darley_boit_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/sargent_daughters_of_edward_darley_boit_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/sargent_daughters_of_edward_darley_boit_animated_640w.webp",
+    "title": "The Daughters of Edward Darley Boit - John Singer Sargent (AI Animated)",
+    "type": "video",
+    "date": "2026-12-31",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "John Singer Sargent",
+    "artist_dates": "1856–1925",
+    "original_title": "The Daughters of Edward Darley Boit",
+    "original_date": "1882",
+    "museum": "Museum of Fine Arts Boston",
+    "credit_line": "Image: Wikimedia Commons, John Singer Sargent 001.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:John_Singer_Sargent_001.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Daughters of Edward Darley Boit, by John Singer Sargent, completed in the year of 1882.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/durer_feast_of_the_rosary_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/durer_feast_of_the_rosary_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/durer_feast_of_the_rosary_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/durer_feast_of_the_rosary_animated_640w.webp",
+    "title": "Feast of the Rosary - Albrecht Dürer (AI Animated)",
+    "type": "video",
+    "date": "2026-12-31",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Albrecht Dürer",
+    "artist_dates": "1471–1528",
+    "original_title": "Feast of the Rosary",
+    "original_date": "1506",
+    "museum": "National Gallery Prague",
+    "credit_line": "Image: Wikimedia Commons, Albrecht Dürer - Das Rosenkranzfest (1506).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Das_Rosenkranzfest_(1506).jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Feast of the Rosary, by Albrecht Dürer, completed in the year of 1506.",
+    "looping": false
   }
 ]

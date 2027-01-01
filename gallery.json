@@ -13153,7 +13153,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Goya_Dog.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Dog, by Francisco Goya, completed in the year of 1820.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Sparse, melancholy solo classical guitar with a soft low string pad, lonely and still, long pauses, earthy ochre mood of early nineteenth-century Spain. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/vrubel_demon_seated_animated.mp4",
@@ -13176,7 +13177,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Mikhail_Vrubel_-_%D0%94%D0%B5%D0%BC%D0%BE%D0%BD_(%D1%81%D0%B8%D0%B4%D1%8F%D1%89%D0%B8%D0%B9)_-_Google_Art_Project.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Demon Seated, by Mikhail Vrubel, completed in the year of 1890.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Brooding Russian late-Romantic chamber piece: low cello melody over soft piano chords and a distant string drone, dusky violet mood, slow and introspective. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/velazquez_waterseller_of_seville_animated.mp4",
@@ -13199,7 +13201,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:El_aguador_de_Sevilla,_por_Diego_Vel%C3%A1zquez.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Waterseller of Seville, by Diego Velázquez, completed in the year of 1620.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Quiet Spanish Baroque guitar and viola da gamba, warm and solemn, sparse plucked chords in a dim Seville tavern, unhurried and contemplative. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_fight_between_carnival_and_lent_animated.mp4",
@@ -13222,6 +13225,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_d._%C3%84._066.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Fight Between Carnival and Lent, by Pieter Bruegel the Elder, completed in the year of 1559.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Lively Flemish Renaissance street music: bagpipe-like shawm, lute, hurdy-gurdy and light tabor drum in a jaunty dance, rustic and playful, moderate tempo. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

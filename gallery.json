@@ -13131,5 +13131,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Feast of the Rosary, by Albrecht Dürer, completed in the year of 1506.",
     "looping": false,
     "music_prompt": "Bright Renaissance consort: lute, recorders, viola da gamba and gentle tambourine, festive and radiant like a sunlit Venetian celebration. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/goya_the_dog_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/goya_the_dog_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/goya_the_dog_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/goya_the_dog_animated_640w.webp",
+    "title": "The Dog - Francisco Goya (AI Animated)",
+    "type": "video",
+    "date": "2027-01-01",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Francisco Goya",
+    "artist_dates": "1746–1828",
+    "original_title": "The Dog",
+    "original_date": "1820–1823",
+    "museum": "Museo del Prado",
+    "credit_line": "Image: Wikimedia Commons, Goya Dog.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Goya_Dog.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Dog, by Francisco Goya, completed in the year of 1820.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/vrubel_demon_seated_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/vrubel_demon_seated_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/vrubel_demon_seated_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/vrubel_demon_seated_animated_640w.webp",
+    "title": "The Demon Seated - Mikhail Vrubel (AI Animated)",
+    "type": "video",
+    "date": "2027-01-01",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Mikhail Vrubel",
+    "artist_dates": "1856–1910",
+    "original_title": "The Demon Seated",
+    "original_date": "1890",
+    "museum": "Tretyakov Gallery",
+    "credit_line": "Image: Wikimedia Commons, Mikhail Vrubel - Демон (сидящий) - Google Art Project.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mikhail_Vrubel_-_%D0%94%D0%B5%D0%BC%D0%BE%D0%BD_(%D1%81%D0%B8%D0%B4%D1%8F%D1%89%D0%B8%D0%B9)_-_Google_Art_Project.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Demon Seated, by Mikhail Vrubel, completed in the year of 1890.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/velazquez_waterseller_of_seville_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/velazquez_waterseller_of_seville_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/velazquez_waterseller_of_seville_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/velazquez_waterseller_of_seville_animated_640w.webp",
+    "title": "The Waterseller of Seville - Diego Velázquez (AI Animated)",
+    "type": "video",
+    "date": "2027-01-01",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Diego Velázquez",
+    "artist_dates": "1599–1660",
+    "original_title": "The Waterseller of Seville",
+    "original_date": "c. 1620",
+    "museum": "Apsley House",
+    "credit_line": "Image: Wikimedia Commons, El aguador de Sevilla, por Diego Velázquez.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:El_aguador_de_Sevilla,_por_Diego_Vel%C3%A1zquez.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Waterseller of Seville, by Diego Velázquez, completed in the year of 1620.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_fight_between_carnival_and_lent_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_fight_between_carnival_and_lent_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_fight_between_carnival_and_lent_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/bruegel_fight_between_carnival_and_lent_animated_640w.webp",
+    "title": "The Fight Between Carnival and Lent - Pieter Bruegel the Elder (AI Animated)",
+    "type": "video",
+    "date": "2027-01-01",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Pieter Bruegel the Elder",
+    "artist_dates": "1520s–1569",
+    "original_title": "The Fight Between Carnival and Lent",
+    "original_date": "1559",
+    "museum": "Kunsthistorisches Museum",
+    "credit_line": "Image: Wikimedia Commons, Pieter Bruegel d. Ä. 066.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_d._%C3%84._066.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Fight Between Carnival and Lent, by Pieter Bruegel the Elder, completed in the year of 1559.",
+    "looping": false
   }
 ]

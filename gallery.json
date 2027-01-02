@@ -13249,7 +13249,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Konstytucja_3_Maja.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Constitution of May 3, 1791, by Jan Matejko, completed in the year of 1891.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Stately Polish polonaise feel for a festive civic crowd: warm strings, muted brass and light snare, proud and celebratory yet restrained. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_saint_catherine_of_alexandria_animated.mp4",
@@ -13272,7 +13273,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Catherine_of_Alexandria_(Caravaggio).jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Saint Catherine of Alexandria, by Caravaggio, completed in the year of 1598.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Dark Roman Baroque devotion: solo violin over theorbo and low organ drone, grave and tender, candlelit chiaroscuro stillness. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_lady_writing_letter_with_maid_animated.mp4",
@@ -13295,7 +13297,8 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:DublinVermeer.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Lady Writing a Letter with her Maid, by Johannes Vermeer, completed in the year of 1670.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Intimate Dutch Golden Age chamber music: solo viola da gamba and harpsichord, quiet and contemplative, soft window light, gentle unhurried phrasing. Even dynamics, no build or drop. Instrumental, no vocals."
   },
   {
     "src": "https://screensaver-assets.living-art-asset.com/gallery/david_madame_recamier_animated.mp4",
@@ -13318,6 +13321,7 @@
     "source_url": "https://commons.wikimedia.org/wiki/File:Juliette_R%C3%A9camier,_n%C3%A9e_Bernard_-_Jacques-Louis_David_-_Mus%C3%A9e_duLouvre_Peintures_INV_3708.jpg",
     "license": "Public Domain",
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Portrait of Madame Récamier, by Jacques-Louis David, completed in the year of 1800.",
-    "looping": false
+    "looping": false,
+    "music_prompt": "Elegant Neoclassical salon piece: fortepiano with a soft string trio, graceful and serene, poised Parisian calm around 1800. Even dynamics, no build or drop. Instrumental, no vocals."
   }
 ]

@@ -13227,5 +13227,97 @@
     "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled The Fight Between Carnival and Lent, by Pieter Bruegel the Elder, completed in the year of 1559.",
     "looping": false,
     "music_prompt": "Lively Flemish Renaissance street music: bagpipe-like shawm, lute, hurdy-gurdy and light tabor drum in a jaunty dance, rustic and playful, moderate tempo. Even dynamics, no build or drop. Instrumental, no vocals."
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/matejko_constitution_of_may_3_1791_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/matejko_constitution_of_may_3_1791_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/matejko_constitution_of_may_3_1791_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/matejko_constitution_of_may_3_1791_animated_640w.webp",
+    "title": "Constitution of May 3, 1791 - Jan Matejko (AI Animated)",
+    "type": "video",
+    "date": "2027-01-02",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Jan Matejko",
+    "artist_dates": "1838–1893",
+    "original_title": "Constitution of May 3, 1791",
+    "original_date": "1891",
+    "museum": "Royal Castle in Warsaw",
+    "credit_line": "Image: Wikimedia Commons, Konstytucja 3 Maja.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Konstytucja_3_Maja.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Constitution of May 3, 1791, by Jan Matejko, completed in the year of 1891.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_saint_catherine_of_alexandria_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_saint_catherine_of_alexandria_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_saint_catherine_of_alexandria_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/caravaggio_saint_catherine_of_alexandria_animated_640w.webp",
+    "title": "Saint Catherine of Alexandria - Caravaggio (AI Animated)",
+    "type": "video",
+    "date": "2027-01-02",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Caravaggio",
+    "artist_dates": "1571–1610",
+    "original_title": "Saint Catherine of Alexandria",
+    "original_date": "1598",
+    "museum": "Thyssen-Bornemisza Museum",
+    "credit_line": "Image: Wikimedia Commons, Saint Catherine of Alexandria (Caravaggio).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Saint_Catherine_of_Alexandria_(Caravaggio).jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Saint Catherine of Alexandria, by Caravaggio, completed in the year of 1598.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_lady_writing_letter_with_maid_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_lady_writing_letter_with_maid_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_lady_writing_letter_with_maid_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/vermeer_lady_writing_letter_with_maid_animated_640w.webp",
+    "title": "Lady Writing a Letter with her Maid - Johannes Vermeer (AI Animated)",
+    "type": "video",
+    "date": "2027-01-02",
+    "tags": [
+      "Renaissance & Baroque"
+    ],
+    "source": "real_artwork",
+    "artist": "Johannes Vermeer",
+    "artist_dates": "1632–1675",
+    "original_title": "Lady Writing a Letter with her Maid",
+    "original_date": "1670",
+    "museum": "National Gallery of Ireland",
+    "credit_line": "Image: Wikimedia Commons, DublinVermeer.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:DublinVermeer.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Lady Writing a Letter with her Maid, by Johannes Vermeer, completed in the year of 1670.",
+    "looping": false
+  },
+  {
+    "src": "https://screensaver-assets.living-art-asset.com/gallery/david_madame_recamier_animated.mp4",
+    "img": "https://screensaver-assets.living-art-asset.com/gallery/david_madame_recamier_2k.webp",
+    "og_img": "https://screensaver-assets.living-art-asset.com/gallery/david_madame_recamier_720p.jpeg",
+    "thumb": "https://screensaver-assets.living-art-asset.com/gallery/david_madame_recamier_animated_640w.webp",
+    "title": "Portrait of Madame Récamier - Jacques-Louis David (AI Animated)",
+    "type": "video",
+    "date": "2027-01-02",
+    "tags": [
+      "19th Century"
+    ],
+    "source": "real_artwork",
+    "artist": "Jacques-Louis David",
+    "artist_dates": "1748–1825",
+    "original_title": "Portrait of Madame Récamier",
+    "original_date": "1800",
+    "museum": "Louvre Museum",
+    "credit_line": "Image: Wikimedia Commons, Juliette Récamier, née Bernard - Jacques-Louis David - Musée duLouvre Peintures INV 3708.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Juliette_R%C3%A9camier,_n%C3%A9e_Bernard_-_Jacques-Louis_David_-_Mus%C3%A9e_duLouvre_Peintures_INV_3708.jpg",
+    "license": "Public Domain",
+    "video_prompt": "Animate this artwork in a single unbroken scene. No camera movements or zooms.\nThis artwork is titled Portrait of Madame Récamier, by Jacques-Louis David, completed in the year of 1800.",
+    "looping": false
   }
 ]
